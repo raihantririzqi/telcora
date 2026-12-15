@@ -6,9 +6,6 @@
   <img src="https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white" alt="Python 3.12">
   <img src="https://img.shields.io/badge/Rust-stable-CE422B?logo=rust&logoColor=white" alt="Rust stable">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-green" alt="MIT source license"></a>
-  <a href="https://github.com/raihantrizqi/telcora/actions/workflows/ci.yml"><img src="https://github.com/raihantrizqi/telcora/actions/workflows/ci.yml/badge.svg?branch=main" alt="GitHub Actions CI status"></a>
-  <img src="https://img.shields.io/badge/Status-Day_001_in_progress-orange" alt="Day 001 in progress">
-  <a href="docs/roadmap.md"><img src="https://img.shields.io/badge/100_Days_of_ML-0%2F100-blue" alt="0 of 100 days verified complete"></a>
 </p>
 
 An open-source end-to-end machine learning platform for customer churn prediction,
