@@ -1,0 +1,16 @@
+[package]
+name = "telcomind-api"
+version = "0.1.0"
+edition = "2024"
+authors = ["Raihan Tri Rizqi Wibowo"]
+license = "MIT"
+publish = false
+description = "Day 001 executable foundation for TelcoMind's future Rust backend."
+
+[dependencies]
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[lints.clippy]
+all = "warn"
