@@ -101,9 +101,10 @@ Push only with user authorization. Do not stage unrelated files.
 
 ## Day 001 state at setup
 
-The stable Rust toolchain, rustfmt, and Clippy exist locally. The dependency-free
-`api/` binary and startup integration test were checked locally. Python 3.12 download
-failed because DNS access was unavailable; Python uv dependencies/lock are not yet
-verified. `gh auth status` reports an invalid token and GitHub API access was
-unavailable; repository existence, creation, push, topics, and remote CI are not
-verified. Keep those items blocked until the environment is repaired and rechecked.
+The stable Rust toolchain, rustfmt, Clippy, Python 3.12, and uv development
+dependencies are installed. `make check`, the API Make targets, and pre-commit checks
+passed locally. The project execution environment cannot resolve GitHub hosts, so
+authenticated repository existence, creation, push, topics, and remote CI are not
+verified. The user's Terminal reports a valid GitHub CLI login, but that credential
+is not available in this execution context. Do not treat a network failure as a
+missing repository; retry remote work when connectivity is available.

@@ -1,8 +1,9 @@
 # TelcoMind — 100 Days of Machine Learning
 
-**Progress: 0/100 days verified complete (0%).** Day 001 is in progress; its local
-Rust checks passed. Python dependency resolution, GitHub publication, and remote CI
-remain blocked and unverified. See [the Day 001 journal](docs/daily-progress/day-001.md).
+**Progress: 0/100 days verified complete (0%).** Day 001 is in progress; local
+Python and Rust checks passed. GitHub publication and remote CI remain unverified
+because the project execution environment cannot reach GitHub. See [the Day 001
+journal](docs/daily-progress/day-001.md).
 
 | Days | Phase | Learning outcome |
 | --- | --- | --- |
