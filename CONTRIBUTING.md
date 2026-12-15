@@ -1,4 +1,4 @@
-# Contributing to TelcoMind
+# Contributing to Telcora
 
 This is a paced educational project. Read `AGENTS.md`, `ROADMAP.md`, the requested
 entry in `docs/roadmap.md`, and the latest journal before proposing changes. Do not

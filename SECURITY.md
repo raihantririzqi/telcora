@@ -2,7 +2,7 @@
 
 ## Current support
 
-TelcoMind is an educational pre-release project. Only the latest development state
+Telcora is an educational pre-release project. Only the latest development state
 is reviewed; no production support or response-time SLA is promised. Day 001 has
 no HTTP listener, credentials, database, model loading, or external deployment.
 

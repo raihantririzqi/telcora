@@ -1,4 +1,4 @@
-# TelcoMind Rust backend
+# Telcora Rust backend
 
 ## Current scope
 

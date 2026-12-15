@@ -23,7 +23,7 @@ record the exact license/terms, retrieval date, dataset version, attribution tex
 file hash, and permitted uses in a provenance document. If terms are unclear, pause
 acquisition/reuse and resolve them with the publisher; do not redistribute data.
 
-The MIT license applies to TelcoMind's original source code, not this dataset or
+The MIT license applies to Telcora's original source code, not this dataset or
 third-party artifacts. Treat derived models separately. Sample data may not represent
 current customers, a specific operator, geography, or deployment period. There is
 no established intervention effect, temporal generalization, or causal identification.

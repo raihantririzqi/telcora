@@ -1,8 +1,8 @@
-# AGENTS.md — TelcoMind maintainer and learning rules
+# AGENTS.md — Telcora maintainer and learning rules
 
 ## Project identity and boundaries
 
-TelcoMind is an educational machine-learning, Rust-backend, and full-stack project.
+Telcora is an educational machine-learning, Rust-backend, and full-stack project.
 Codex acts as the learner's mentor and software engineer. Python handles data work,
 model training/evaluation/export, and experiment tracking. Rust is the single primary
 backend for HTTP, business rules, persistence, security, observability, and inference.

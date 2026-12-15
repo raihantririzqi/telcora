@@ -1,6 +1,6 @@
-<h1 align="center">TelcoMind</h1>
+<h1 align="center">Telcora</h1>
 <p align="center"><strong>Learn the fundamentals. Build reliable customer intelligence.</strong></p>
-<p align="center">100 Days of Machine Learning — Building TelcoMind</p>
+<p align="center">100 Days of Machine Learning — Building Telcora</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white" alt="Python 3.12">
@@ -52,7 +52,7 @@ This is an educational and research project, not a production-ready service.
 
 ## Project overview
 
-TelcoMind grows one deliberate learning day at a time. The eventual churn MVP is a
+Telcora grows one deliberate learning day at a time. The eventual churn MVP is a
 reproducible Python training pipeline, a compatible exported model, a Rust REST API,
 and a small Next.js dashboard. Segmentation, extensive analytics, customer management,
 and automated retention workflows may continue after Day 100.
@@ -106,7 +106,7 @@ manual and CLI acquisition instructions, provenance, restrictions, and limitatio
 ## Dataset attribution
 
 Credit BlastChar for the Kaggle distribution and preserve original-provider notices
-associated with the IBM sample data when verified. The author of TelcoMind does not
+associated with the IBM sample data when verified. The author of Telcora does not
 claim ownership of the dataset. The source-code MIT license **does not relicense data**,
 third-party dependencies, third-party materials, or derived model artifacts.
 
@@ -216,12 +216,12 @@ flowchart TD
 ## Project structure
 
 ```text
-telcomind/
+telcora/
 ├── .github/               # CI, issue forms, pull request template
 ├── configs/               # Future experiment configuration
 ├── data/                  # Local raw/interim/processed/external data + policy
 ├── notebooks/             # Future exploratory work; conventions now
-├── src/telcomind/          # Python package; future data/features/models/etc.
+├── src/telcora/          # Python package; future data/features/models/etc.
 ├── api/                   # Rust binary, Cargo.lock, startup test, backend plan
 ├── dashboard/             # Reserved for Next.js
 ├── models/                # Ignored fitted/exported artifacts
@@ -252,7 +252,7 @@ linker (Xcode Command Line Tools on macOS). GitHub CLI is needed for publication
 The supported initial development target is macOS Apple Silicon; CI targets Linux.
 
 This repository currently exists locally. A verified clone URL will be added after
-GitHub publication. Open the `telcomind` folder in VS Code, then use its terminal.
+GitHub publication. Open the `telcora` folder in VS Code, then use its terminal.
 
 ## Installation guide
 
@@ -277,7 +277,7 @@ shell activation is optional. No global Python package installation is required.
 To check Python packaging after installation:
 
 ```bash
-uv run --locked python -c "import telcomind; print(telcomind.__name__)"
+uv run --locked python -c "import telcora; print(telcora.__name__)"
 ```
 
 ## Development commands

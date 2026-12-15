@@ -1,6 +1,6 @@
 # 100-day learning roadmap
 
-**Challenge:** 100 Days of Machine Learning — Building TelcoMind
+**Challenge:** 100 Days of Machine Learning — Building Telcora
 
 **Current status:** Day 001 in progress; 0 verified days complete. No future day has started.
 

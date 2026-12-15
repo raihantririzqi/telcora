@@ -1,6 +1,6 @@
 # Code of Conduct
 
-TelcoMind welcomes learners and contributors regardless of experience, background,
+Telcora welcomes learners and contributors regardless of experience, background,
 identity, or circumstances. Treat questions and mistakes as opportunities to learn.
 
 ## Expected conduct

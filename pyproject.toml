@@ -1,5 +1,5 @@
 [project]
-name = "telcomind"
+name = "telcora"
 version = "0.1.0"
 description = "Educational customer intelligence platform: Python training and Rust inference."
 readme = "README.md"
