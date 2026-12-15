@@ -1,9 +1,8 @@
 # Telcora — 100 Days of Machine Learning
 
 **Progress: 0/100 days verified complete (0%).** Day 001 is in progress; local
-Python and Rust checks passed. GitHub publication and remote CI remain unverified
-because the project execution environment cannot reach GitHub. See [the Day 001
-journal](docs/daily-progress/day-001.md).
+Python and Rust checks passed. The public GitHub repository, `main` push, and CI run
+are verified. Topics are not yet verified. See [the Day 001 journal](docs/daily-progress/day-001.md).
 
 | Days | Phase | Learning outcome |
 | --- | --- | --- |

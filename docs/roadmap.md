@@ -20,7 +20,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Estimated time:** 45–90 minutes
 - **References:** Official Python tutorial; Python Packaging User Guide; Cargo Book; Rust Book; uv documentation.
 - **Recommended commit:** `chore: day-001 initialize the learning workspace`
-- **Status:** In progress — external blockers
+- **Status:** In progress — learner evaluation and repository topics pending
 
 ## Day 002 — Python values and functions
 

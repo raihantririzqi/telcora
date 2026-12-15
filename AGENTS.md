@@ -103,8 +103,8 @@ Push only with user authorization. Do not stage unrelated files.
 
 The stable Rust toolchain, rustfmt, Clippy, Python 3.12, and uv development
 dependencies are installed. `make check`, the API Make targets, and pre-commit checks
-passed locally. The project execution environment cannot resolve GitHub hosts, so
-authenticated repository existence, creation, push, topics, and remote CI are not
-verified. The user's Terminal reports a valid GitHub CLI login, but that credential
-is not available in this execution context. Do not treat a network failure as a
-missing repository; retry remote work when connectivity is available.
+passed locally. The user created and pushed the public repository from Terminal;
+provided verification confirms remote `main` matches the local HEAD and the CI run
+passed. GitHub Topics have not been verified. Do not claim topics or later CI runs
+without evidence. The user's Terminal credential is not available in this execution
+context.
