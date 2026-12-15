@@ -14,9 +14,9 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Reproducibility, source versus configuration, ownership vocabulary.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Prepare a minimal Rust executable, Python package metadata, CI, and project documentation.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** Day 001 files match the architecture; no future service or model exists.
-- **Acceptance criteria:** Rust checks pass; Python/GitHub blockers are recorded honestly.
+- **Acceptance criteria:** Python and Rust checks pass; public repository, main push, requested Topics, and CI are verified; no future service or model exists.
 - **Estimated time:** 45–90 minutes
 - **References:** Official Python tutorial; Python Packaging User Guide; Cargo Book; Rust Book; uv documentation.
 - **Recommended commit:** `chore: day-001 initialize the learning workspace`
@@ -28,7 +28,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Objects, mutability, scope, pure functions.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Write synthetic telecom-shaped functions and examples.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** A short learning note and exercises.
 - **Acceptance criteria:** Examples run; each function has a stated input/output.
 - **Estimated time:** 45–90 minutes
@@ -42,7 +42,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Hashing, identity versus equality, complexity intuition.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Transform small synthetic customer records.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** Collection exercises and note.
 - **Acceptance criteria:** Expected transformations are checked manually.
 - **Estimated time:** 45–90 minutes
@@ -56,7 +56,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Boolean logic, loop invariants.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Summarize synthetic subscription counts.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** Small script and tests.
 - **Acceptance criteria:** Edge cases and empty input are handled.
 - **Estimated time:** 45–90 minutes
@@ -70,8 +70,8 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Call stack and exception propagation.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Refactor exercises into importable modules.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
-- **Expected files:** Package exercise and journal.
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
+- **Expected files:** Package exercises and tests.
 - **Acceptance criteria:** Imports work through installed package.
 - **Estimated time:** 45–90 minutes
 - **References:** Python tutorial: modules and errors/exceptions.
@@ -84,7 +84,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Vectors, matrices, broadcasting.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Analyze a synthetic numeric table.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** Notebook or Python exercise.
 - **Acceptance criteria:** Shapes and expected arithmetic are explained.
 - **Estimated time:** 45–90 minutes
@@ -98,7 +98,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Reduction axes and numerical precision.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Compute synthetic customer summaries.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** Notebook exercise.
 - **Acceptance criteria:** Axis choices are correct and reproducible.
 - **Estimated time:** 45–90 minutes
@@ -112,7 +112,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Tabular schema and cardinality.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Read a synthetic CSV fixture.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** Notebook and schema note.
 - **Acceptance criteria:** No real dataset download before scheduled day.
 - **Estimated time:** 45–90 minutes
@@ -126,7 +126,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Sampling frame, unit of observation, target.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Download privately; record license, source, hash, schema.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** Local data and provenance note.
 - **Acceptance criteria:** Terms recorded; raw file ignored by Git; no data commit.
 - **Estimated time:** 45–90 minutes
@@ -140,7 +140,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Sampling, stratification, temporal/group split logic.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Document schema, target, IDs, split manifest.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** Data card and split metadata.
 - **Acceptance criteria:** Split choice justified; test labels remain sealed.
 - **Estimated time:** 45–90 minutes
@@ -154,7 +154,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Missingness mechanisms and measurement scales.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Profile blanks, numeric parsing, categories.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** Validation note.
 - **Acceptance criteria:** Every conversion has explicit evidence/rule.
 - **Estimated time:** 45–90 minutes
@@ -168,7 +168,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Invariants and domain constraints.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Implement validation for controlled synthetic fixtures.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** Validator and tests.
 - **Acceptance criteria:** Good fixture passes; malformed fixtures fail clearly.
 - **Estimated time:** 45–90 minutes
@@ -182,7 +182,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Uniqueness and duplicate definitions.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Audit IDs and duplicate rows.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** Audit report.
 - **Acceptance criteria:** No identifier is treated as an ordinary predictor.
 - **Estimated time:** 45–90 minutes
@@ -196,7 +196,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Bias introduced by deletion/imputation.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Create deterministic cleaning functions.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** Cleaning module and tests.
 - **Acceptance criteria:** Input preserved; output differences explained.
 - **Estimated time:** 45–90 minutes
@@ -210,7 +210,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Counts, denominators, uncertainty.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Produce a privacy-safe data quality report.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** Report in reports/.
 - **Acceptance criteria:** No raw rows, claims sourced to measured file.
 - **Estimated time:** 45–90 minutes
@@ -224,7 +224,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Location, spread, skew, outliers.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Plot target and numeric distributions.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** Notebook and figures.
 - **Acceptance criteria:** Test partition excluded; axes and sample stated.
 - **Estimated time:** 45–90 minutes
@@ -238,7 +238,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Conditional proportions.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Plot service/contract categories.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** Notebook figures.
 - **Acceptance criteria:** Small denominators disclosed.
 - **Estimated time:** 45–90 minutes
@@ -252,7 +252,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Correlation limits, confounding.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Compare features and churn by training split.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** Notebook and notes.
 - **Acceptance criteria:** No outcome leakage or causal language.
 - **Estimated time:** 45–90 minutes
@@ -266,7 +266,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Rates, denominators, uncertainty.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Compare contract, tenure, service slices.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** Aggregate report.
 - **Acceptance criteria:** Only aggregate values; sparse groups flagged.
 - **Estimated time:** 45–90 minutes
@@ -280,8 +280,8 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Hypothesis versus evidence.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Record candidate transformations and risks.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
-- **Expected files:** Day 020 journal.
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
+- **Expected files:** EDA report and figures.
 - **Acceptance criteria:** Each decision has provenance; test stays sealed.
 - **Estimated time:** 45–90 minutes
 - **References:** scikit-learn user guide; dataset publisher documentation.
@@ -294,7 +294,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Bayes rule, base rates.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Work numerical synthetic examples.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** Math note and exercises.
 - **Acceptance criteria:** Answers derived by hand and checked.
 - **Estimated time:** 45–90 minutes
@@ -308,7 +308,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Random variables, standard error, intervals.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Calculate interval examples.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** Notebook/note.
 - **Acceptance criteria:** Method and assumptions stated.
 - **Estimated time:** 45–90 minutes
@@ -322,7 +322,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Null hypotheses, p-values, multiple tests.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Test one predeclared synthetic question.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** Analysis note.
 - **Acceptance criteria:** No causal interpretation; disclose multiplicity.
 - **Estimated time:** 45–90 minutes
@@ -336,7 +336,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Odds, risk difference, Cramers V.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Calculate selected descriptive associations.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** Notebook.
 - **Acceptance criteria:** Metric definitions and denominators correct.
 - **Estimated time:** 45–90 minutes
@@ -350,8 +350,8 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Selection bias and external validity.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Create a compact evidence table.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
-- **Expected files:** Day 025 journal.
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
+- **Expected files:** Statistical analysis report and test results.
 - **Acceptance criteria:** Claims match computed evidence.
 - **Estimated time:** 45–90 minutes
 - **References:** OpenIntro Statistics and dataset limitations guidance.
@@ -364,7 +364,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Generalization and selection bias.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Create split utility for data at this stage.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** Split module/tests.
 - **Acceptance criteria:** Test set remains untouched.
 - **Estimated time:** 45–90 minutes
@@ -378,7 +378,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Indicator vectors and dimensionality.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Compare one-hot strategies on train/validation.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** Feature note.
 - **Acceptance criteria:** Vocabulary learned from train only.
 - **Estimated time:** 45–90 minutes
@@ -392,7 +392,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Mean/variance and imputation assumptions.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Build a fitted preprocessing pipeline.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** Pipeline tests.
 - **Acceptance criteria:** Validation transform never calls fit.
 - **Estimated time:** 45–90 minutes
@@ -406,7 +406,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Ratios, interactions, leakage.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Test candidate derived features.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** Feature module.
 - **Acceptance criteria:** No post-outcome variables; ablation documented.
 - **Estimated time:** 45–90 minutes
@@ -420,7 +420,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Composition and fit/transform distinction.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Create baseline preprocessing pipeline.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** Pipeline and tests.
 - **Acceptance criteria:** Fit confined to training folds.
 - **Estimated time:** 45–90 minutes
@@ -434,7 +434,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Dot products, norms, matrix dimensions.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Manually compute small linear scores.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** Learning note.
 - **Acceptance criteria:** Dimensions reconcile.
 - **Estimated time:** 45–90 minutes
@@ -448,7 +448,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Derivative, learning rate, gradient.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Implement scalar synthetic descent exercise.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** Notebook exercise.
 - **Acceptance criteria:** Loss decreases for chosen stable example.
 - **Estimated time:** 45–90 minutes
@@ -462,7 +462,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Sigmoid, log loss, regularization.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Train baseline with pipeline.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** Baseline report.
 - **Acceptance criteria:** No test-based tuning.
 - **Estimated time:** 45–90 minutes
@@ -476,7 +476,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Decision costs and thresholds.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Select provisional threshold on validation only.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** Threshold note.
 - **Acceptance criteria:** Test remains untouched; confusion matrix labeled.
 - **Estimated time:** 45–90 minutes
@@ -490,7 +490,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Odds ratios and scale dependence.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Review synthetic or training/validation errors.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** Error analysis.
 - **Acceptance criteria:** Interpretation includes caveats.
 - **Estimated time:** 45–90 minutes
@@ -504,7 +504,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Distance metrics and scaling.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Compare small k values on validation.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** Experiment record.
 - **Acceptance criteria:** Scaling fit on training folds.
 - **Estimated time:** 45–90 minutes
@@ -518,7 +518,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Impurity, entropy/Gini.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Train a constrained tree.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** Tree report.
 - **Acceptance criteria:** Depth and split criteria explained.
 - **Estimated time:** 45–90 minutes
@@ -532,7 +532,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Bias-variance intuition.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Plot train/validation behavior.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** Experiment note.
 - **Acceptance criteria:** No test set used for tuning.
 - **Estimated time:** 45–90 minutes
@@ -546,7 +546,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Hinge loss, margin, support vectors.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Train scaled linear SVM.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** Experiment record.
 - **Acceptance criteria:** Probability need/calibration stated.
 - **Estimated time:** 45–90 minutes
@@ -560,7 +560,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Kernel similarity and C/gamma.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Run bounded validation comparison.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** Experiment record.
 - **Acceptance criteria:** Search space and scale documented.
 - **Estimated time:** 45–90 minutes
@@ -574,7 +574,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Bootstrap and variance reduction.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Train forest baseline.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** Experiment report.
 - **Acceptance criteria:** Seed and compute budget recorded.
 - **Estimated time:** 45–90 minutes
@@ -588,7 +588,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Permutation importance limits.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Compare validation slices.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** Analysis note.
 - **Acceptance criteria:** Importance not presented as causality.
 - **Estimated time:** 45–90 minutes
@@ -602,7 +602,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Gradient boosting intuition.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Train modest candidate after dependencies are scheduled.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** Experiment report.
 - **Acceptance criteria:** No test tuning; params recorded.
 - **Estimated time:** 45–90 minutes
@@ -616,7 +616,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Loss and shrinkage.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Use bounded validation search.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** Comparison table.
 - **Acceptance criteria:** Compute and metric tradeoffs reported.
 - **Estimated time:** 45–90 minutes
@@ -630,7 +630,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Leaf-wise growth and overfit risk.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Train a modest candidate.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** Experiment report.
 - **Acceptance criteria:** Version/platform compatibility recorded.
 - **Estimated time:** 45–90 minutes
@@ -644,7 +644,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Metric uncertainty and paired comparisons.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Evaluate identical folds.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** Model comparison report.
 - **Acceptance criteria:** No invented score; same data protocol.
 - **Estimated time:** 45–90 minutes
@@ -658,8 +658,8 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Selection bias and multiple comparisons.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Freeze shortlist and reasoning.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
-- **Expected files:** Day 050 journal.
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
+- **Expected files:** Model comparison report and experiment configuration.
 - **Acceptance criteria:** Test partition remains sealed.
 - **Estimated time:** 45–90 minutes
 - **References:** scikit-learn model selection guide.
@@ -672,7 +672,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Confusion matrix derivations.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Test metric functions on hand-calculated fixture.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** Metric module/tests.
 - **Acceptance criteria:** Positive class explicit.
 - **Estimated time:** 45–90 minutes
@@ -686,7 +686,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Ranking metrics and prevalence.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Plot validation curves.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** Figures/report.
 - **Acceptance criteria:** PR-AUC definition declared.
 - **Estimated time:** 45–90 minutes
@@ -700,7 +700,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Fold variance and leakage.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Build reproducible CV evaluation.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** Experiment config.
 - **Acceptance criteria:** Pipeline refit inside every fold.
 - **Estimated time:** 45–90 minutes
@@ -714,7 +714,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Brier score, reliability curve.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Compare calibration candidates on validation.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** Calibration report.
 - **Acceptance criteria:** No calibrator fit on test.
 - **Estimated time:** 45–90 minutes
@@ -728,7 +728,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Expected cost.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Sensitivity analysis over costs.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** Decision note.
 - **Acceptance criteria:** Assumptions labeled hypothetical.
 - **Estimated time:** 45–90 minutes
@@ -742,7 +742,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Rates and uncertainty.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Aggregate validation errors.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** Fairness/error report.
 - **Acceptance criteria:** No small-cell disclosures or unsupported claims.
 - **Estimated time:** 45–90 minutes
@@ -756,7 +756,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Nested CV logic.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Plan or run bounded nested evaluation.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** Protocol report.
 - **Acceptance criteria:** Outer folds isolated from tuning.
 - **Estimated time:** 45–90 minutes
@@ -770,7 +770,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Holdout independence.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Write evaluation plan before final test.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** Signed-off local plan.
 - **Acceptance criteria:** No test metrics inspected early.
 - **Estimated time:** 45–90 minutes
@@ -784,7 +784,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Uncertainty and generalization.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Report prescribed metrics and calibration.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** Final evaluation report.
 - **Acceptance criteria:** Full provenance; no performance claim without output.
 - **Estimated time:** 45–90 minutes
@@ -798,7 +798,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Search cost and distributions.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Configure randomized search with CV.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** Search configuration.
 - **Acceptance criteria:** Budget/reproducibility documented.
 - **Estimated time:** 45–90 minutes
@@ -812,7 +812,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Exploration versus exploitation.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Run limited validation-only optimization.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** Experiment record.
 - **Acceptance criteria:** Search seed and budget logged.
 - **Estimated time:** 45–90 minutes
@@ -826,7 +826,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Expected utility and constraints.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Compare thresholds then freeze.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** Threshold analysis.
 - **Acceptance criteria:** Never optimize on final test.
 - **Estimated time:** 45–90 minutes
@@ -840,7 +840,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Variance and sensitivity.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Run perturbation/split checks.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** Robustness note.
 - **Acceptance criteria:** Limitations and negative findings retained.
 - **Estimated time:** 45–90 minutes
@@ -854,8 +854,8 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Selection optimism.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Summarize search and compute cost.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
-- **Expected files:** Day 060 journal.
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
+- **Expected files:** Tuning results and selected configuration.
 - **Acceptance criteria:** No cherry-picking.
 - **Estimated time:** 45–90 minutes
 - **References:** scikit-learn clustering guide.
@@ -868,7 +868,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Distance and scaling.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Create synthetic clustering example.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** Learning note.
 - **Acceptance criteria:** Clusters are descriptive, not labels.
 - **Estimated time:** 45–90 minutes
@@ -882,7 +882,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Centroids, inertia.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Scale using training-fitted transformations.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** Experiment.
 - **Acceptance criteria:** Seed and k rationale recorded.
 - **Estimated time:** 45–90 minutes
@@ -896,7 +896,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Within/between dispersion.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Evaluate several bounded k values.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** Cluster report.
 - **Acceptance criteria:** No claim of objectively true segments.
 - **Estimated time:** 45–90 minutes
@@ -910,7 +910,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Standardized versus original units.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Profile training clusters.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** Aggregate table/figure.
 - **Acceptance criteria:** Small groups and privacy reviewed.
 - **Estimated time:** 45–90 minutes
@@ -924,8 +924,8 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Cluster assignment uncertainty.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Compare seeds and held-out assignment.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
-- **Expected files:** Day 065 journal.
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
+- **Expected files:** Cluster evaluation report and plots.
 - **Acceptance criteria:** Do not call clusters customer identities.
 - **Estimated time:** 45–90 minutes
 - **References:** SHAP documentation and NIST AI RMF.
@@ -938,7 +938,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Conditional dependence caveats.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Explain a synthetic classifier.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** Learning note.
 - **Acceptance criteria:** Associations not causal.
 - **Estimated time:** 45–90 minutes
@@ -952,7 +952,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Permutation and correlated features.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Run repeated permutations.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** Importance report.
 - **Acceptance criteria:** Validation only; uncertainty shown.
 - **Estimated time:** 45–90 minutes
@@ -966,7 +966,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Shapley values.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Select supported model/explainer.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** Experiment note.
 - **Acceptance criteria:** Background data and explainer declared.
 - **Estimated time:** 45–90 minutes
@@ -980,7 +980,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Baseline expectation and contributions.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Explain synthetic or permitted aggregate-safe cases.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** Explanation examples.
 - **Acceptance criteria:** No private customer row published.
 - **Estimated time:** 45–90 minutes
@@ -994,8 +994,8 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Stability and causality.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Review explanation consistency.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
-- **Expected files:** Day 070 journal.
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
+- **Expected files:** Explainability report and figures.
 - **Acceptance criteria:** No retention action treated as proven.
 - **Estimated time:** 45–90 minutes
 - **References:** PyTorch tensor and autograd tutorials.
@@ -1008,7 +1008,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Tensor operations and derivatives.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Build a small synthetic tensor exercise.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** Notebook.
 - **Acceptance criteria:** Seed and dimensions stated.
 - **Estimated time:** 45–90 minutes
@@ -1022,7 +1022,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Activations and parameter counts.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Train on synthetic/tabular training partition.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** Model code/report.
 - **Acceptance criteria:** Validation-only model selection.
 - **Estimated time:** 45–90 minutes
@@ -1036,7 +1036,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Gradient and optimization.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Write a bounded training loop.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** Training module/tests.
 - **Acceptance criteria:** Reproducible settings and stopping rule.
 - **Estimated time:** 45–90 minutes
@@ -1050,7 +1050,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Generalization and regularization.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Run small controlled experiment.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** Experiment report.
 - **Acceptance criteria:** Same validation protocol.
 - **Estimated time:** 45–90 minutes
@@ -1064,7 +1064,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Ownership enforces valid access and memory safety without a garbage collector.
 - **Mathematics:** Identify the type, state, or numeric invariant relevant to the day's topic and trace one small example manually.
 - **Implementation task:** Trace moves, shared/mutable borrows, and scope on paper; compile tiny isolated examples.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** A focused learning note, implementation, and relevant test or evidence.
 - **Acceptance criteria:** Draw and explain which binding owns a value and how long each borrow remains valid.
 - **Estimated time:** 45–90 minutes
@@ -1078,7 +1078,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Structs group fields; enums model alternatives; traits express shared behavior; Result and Option encode absence/failure.
 - **Mathematics:** Identify the type, state, or numeric invariant relevant to the day's topic and trace one small example manually.
 - **Implementation task:** Model a small telecom value using struct/enum and return a typed Result from a pure function.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** A focused learning note, implementation, and relevant test or evidence.
 - **Acceptance criteria:** Examples compile and include a handled success and error branch.
 - **Estimated time:** 45–90 minutes
@@ -1092,7 +1092,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Async/await cooperatively yields; Tokio schedules tasks; Axum composes routes and shared state.
 - **Mathematics:** Identify the type, state, or numeric invariant relevant to the day's topic and trace one small example manually.
 - **Implementation task:** Build a health route and one integration test; verify stable dependency versions first.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** A focused learning note, implementation, and relevant test or evidence.
 - **Acceptance criteria:** Service starts, responds to health request, and shuts down cleanly.
 - **Estimated time:** 45–90 minutes
@@ -1106,7 +1106,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Relational constraints, transactions, migration history, compile-time/runtime query checks.
 - **Mathematics:** Identify the type, state, or numeric invariant relevant to the day's topic and trace one small example manually.
 - **Implementation task:** Add a local development database path and one repository operation; never commit credentials.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** A focused learning note, implementation, and relevant test or evidence.
 - **Acceptance criteria:** Migration applies reproducibly and query parameters prevent SQL concatenation.
 - **Estimated time:** 45–90 minutes
@@ -1120,7 +1120,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** HTTP methods/statuses, DTOs, validation invariants, safe error responses.
 - **Mathematics:** Identify the type, state, or numeric invariant relevant to the day's topic and trace one small example manually.
 - **Implementation task:** Implement and test the health and planned churn request contract without a model until it exists.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** A focused learning note, implementation, and relevant test or evidence.
 - **Acceptance criteria:** Invalid input receives a stable client error; internal details are not exposed.
 - **Estimated time:** 45–90 minutes
@@ -1134,7 +1134,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** ONNX graph operators, opsets, tensor types, converter coverage.
 - **Mathematics:** Identify the type, state, or numeric invariant relevant to the day's topic and trace one small example manually.
 - **Implementation task:** Export a selected pipeline only if supported; record versions and artifact contract.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** A focused learning note, implementation, and relevant test or evidence.
 - **Acceptance criteria:** Unsupported operators stop the path and trigger a documented alternative review.
 - **Estimated time:** 45–90 minutes
@@ -1148,7 +1148,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Tensor shape/dtype, runtime compatibility, owned buffers, numerical precision.
 - **Mathematics:** Identify the type, state, or numeric invariant relevant to the day's topic and trace one small example manually.
 - **Implementation task:** Run a fixed synthetic fixture through ort after verifying stable crate and platform support.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** A focused learning note, implementation, and relevant test or evidence.
 - **Acceptance criteria:** Output shape, class order, and probability semantics match the artifact contract.
 - **Estimated time:** 45–90 minutes
@@ -1162,7 +1162,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Bounded blocking work, latency budgets, model lifecycle, feature schema.
 - **Mathematics:** Identify the type, state, or numeric invariant relevant to the day's topic and trace one small example manually.
 - **Implementation task:** Implement the single-customer churn prediction path only when export/runtime gates pass.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** A focused learning note, implementation, and relevant test or evidence.
 - **Acceptance criteria:** Request validation and inference response use the documented feature contract.
 - **Estimated time:** 45–90 minutes
@@ -1176,7 +1176,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Absolute and relative tolerance; floating point accumulation; class mapping.
 - **Mathematics:** Identify the type, state, or numeric invariant relevant to the day's topic and trace one small example manually.
 - **Implementation task:** Run typical, boundary, missing/unknown cases against deterministic synthetic fixtures.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** A focused learning note, implementation, and relevant test or evidence.
 - **Acceptance criteria:** Tolerance is justified and all probabilities/classes agree within contract.
 - **Estimated time:** 45–90 minutes
@@ -1190,7 +1190,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Schema compatibility, required/optional fields, operation identifiers.
 - **Mathematics:** Identify the type, state, or numeric invariant relevant to the day's topic and trace one small example manually.
 - **Implementation task:** Generate OpenAPI with utoipa and review Swagger UI exposure.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** A focused learning note, implementation, and relevant test or evidence.
 - **Acceptance criteria:** Generated docs match runtime behavior and reveal no unsupported endpoint claims.
 - **Estimated time:** 45–90 minutes
@@ -1204,7 +1204,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Client/server boundaries, components, state, form semantics.
 - **Mathematics:** Identify the type, state, or numeric invariant relevant to the day's topic and trace one small example manually.
 - **Implementation task:** Initialize Next.js and TypeScript only when this phase begins; add a responsive shell.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** A focused learning note, implementation, and relevant test or evidence.
 - **Acceptance criteria:** App builds and core form controls are keyboard accessible.
 - **Estimated time:** 45–90 minutes
@@ -1218,7 +1218,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Client/server boundaries.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Set up Next.js, TypeScript, Tailwind.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** Dashboard app.
 - **Acceptance criteria:** No secret keys in browser bundle.
 - **Estimated time:** 45–90 minutes
@@ -1232,7 +1232,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Input constraints and UX.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Create form schema aligned with API.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** UI and component checks.
 - **Acceptance criteria:** Validation mirrors contract; explain required fields.
 - **Estimated time:** 45–90 minutes
@@ -1246,7 +1246,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Async state transitions.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Add typed client and synthetic mock states.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** Dashboard integration layer.
 - **Acceptance criteria:** No fabricated live prediction.
 - **Estimated time:** 45–90 minutes
@@ -1260,7 +1260,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Rates, intervals, thresholds.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Design empty/loading/data provenance states.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** Dashboard views.
 - **Acceptance criteria:** Only backed-by-data outputs shown.
 - **Estimated time:** 45–90 minutes
@@ -1274,7 +1274,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** CORS, request lifecycle.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Exercise prediction flow end-to-end.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** Integration evidence.
 - **Acceptance criteria:** No public unauthenticated production exposure.
 - **Estimated time:** 45–90 minutes
@@ -1288,7 +1288,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Image layers and runtime config.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Write minimal API and dashboard build containers.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** Dockerfiles.
 - **Acceptance criteria:** No secret baked into image.
 - **Estimated time:** 45–90 minutes
@@ -1302,7 +1302,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Least privilege and supply chain.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Add cache, dependency review, artifact checks.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** Workflow updates.
 - **Acceptance criteria:** Pin/review actions and permissions.
 - **Estimated time:** 45–90 minutes
@@ -1316,7 +1316,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Lineage and reproducibility.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Introduce MLflow locally.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** Experiment records.
 - **Acceptance criteria:** No data/secrets uploaded externally.
 - **Estimated time:** 45–90 minutes
@@ -1330,7 +1330,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Distribution shift.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Add synthetic drift checks and documented triggers.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** Monitoring note/tests.
 - **Acceptance criteria:** No claim of production detection.
 - **Estimated time:** 45–90 minutes
@@ -1344,7 +1344,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Contract and failure testing.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Create synthetic full-flow tests.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** Integration test suite.
 - **Acceptance criteria:** No private data; expected errors covered.
 - **Estimated time:** 45–90 minutes
@@ -1358,7 +1358,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Threat boundaries.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Address findings with small tested changes.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** Security checklist/evidence.
 - **Acceptance criteria:** No deployment until high-risk findings resolved.
 - **Estimated time:** 45–90 minutes
@@ -1372,7 +1372,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Capacity and operational tradeoffs.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Write deployment plan and local runbook.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** Readiness decision.
 - **Acceptance criteria:** No paid provisioning without separate approval.
 - **Estimated time:** 45–90 minutes
@@ -1386,7 +1386,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Evidence quality.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Complete reproducible user and maintainer guides.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** Release documentation.
 - **Acceptance criteria:** No fabricated scores or unsupported claims.
 - **Estimated time:** 45–90 minutes
@@ -1400,7 +1400,7 @@ The product priority is one churn-prediction MVP: Python model training, a compa
 - **Core concept:** Versioning and changelog.
 - **Mathematics:** As appropriate to the named topic; write a small hand calculation before relying on a library.
 - **Implementation task:** Run final checks; prepare release notes.
-- **Checklist:** [ ] Read prior journal and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Record five evaluation answers
+- **Checklist:** [ ] Review current roadmap progress and scope  [ ] Explain the concept in own words  [ ] Complete the bounded task  [ ] Run relevant checks  [ ] Answer five evaluation questions in chat
 - **Expected files:** Release candidate.
 - **Acceptance criteria:** Only release if all gates pass; unresolved work listed.
 - **Estimated time:** 45–90 minutes

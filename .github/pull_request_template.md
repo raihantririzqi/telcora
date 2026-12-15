@@ -16,7 +16,7 @@ List commands actually run and their outcomes. Identify skipped checks and why.
 
 - [ ] This change stays within the requested learning day.
 - [ ] New behavior has meaningful tests; `make check` passes.
-- [ ] Documentation, journal, and roadmap status match observed evidence.
+- [ ] Documentation and roadmap status match observed evidence.
 - [ ] No credentials, personal files, dataset rows, or model artifacts are staged.
 - [ ] Any new dependency has a reason and an updated lockfile.
 - [ ] Limitations and future work are stated without fabricated results.

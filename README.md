@@ -21,7 +21,7 @@ This is an educational and research project, not a production-ready service.
 > local Python/Rust checks pass. The public GitHub repository and `main` push are
 > verified, and its CI run passed. All 13 repository Topics are verified. No dataset has been downloaded. No model,
 > prediction endpoint, benchmark, or dashboard is implemented.
-> See the [Day 001 evidence and blockers](docs/daily-progress/day-001.md).
+> See the [Day 001 plan and current progress](docs/roadmap.md).
 
 ## Table of contents
 
@@ -148,7 +148,7 @@ See the curated [official learning resources](docs/resources.md) for Python, ML,
 
 No FastAPI service is part of the primary architecture. Python runtime dependencies
 are empty on Day 001. Rust dependencies are empty. Jupyter will be added when the
-first notebook is needed. See [installation status](docs/daily-progress/day-001.md)
+first notebook is needed. See the [Day 001 progress](docs/roadmap.md)
 before interpreting configured tools as installed tools.
 
 ## System architecture
@@ -229,9 +229,8 @@ telcora/
 ├── scripts/               # Future small developer utilities
 ├── tests/                 # Python import/package smoke test
 ├── docs/architecture/      # Decisions, endpoint plan, ML/inference standards
-├── docs/daily-progress/    # Day 001 journal and one reusable template
 ├── docs/experiments/       # Future evidence-backed experiment reports
-├── docs/learning/          # Learning notes and evaluation questions
+├── docs/learning/          # Learning concepts and evaluation questions
 ├── docs/roadmap.md         # Detailed Days 001–100
 ├── AGENTS.md              # Mentor and engineering workflow
 ├── pyproject.toml         # Python package and tool configuration
@@ -332,12 +331,12 @@ product features are explicitly deferred beyond Day 100.
 
 | Day | Topic | Status | Evidence |
 | --- | --- | --- | --- |
-| 001 | Project initialization: Python + Rust | In progress; learner evaluation pending | [Journal](docs/daily-progress/day-001.md) |
+| 001 | Project initialization: Python + Rust | In progress; learner evaluation in chat pending | [Plan](docs/roadmap.md) |
 | 002–100 | Scheduled learning work | Planned, not started | [Daily roadmap](docs/roadmap.md) |
 
-Completion means the day's acceptance criteria are verified. It does not imply
-mastery by the learner; evaluation answers are recorded separately. Only Day 001
-and a [journal template](docs/daily-progress/template.md) exist today.
+Completion means the day's acceptance criteria are verified and the learner completes
+the evaluation in chat. It does not imply mastery. The roadmap tracks progress; no
+personal daily journals are created.
 
 ## Contribution guidelines
 

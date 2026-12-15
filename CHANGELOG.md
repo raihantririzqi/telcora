@@ -9,11 +9,10 @@ All notable changes are recorded here. No release has been published.
 - Day 001 Python package layout, smoke test, uv/Ruff/Pytest/pre-commit configuration.
 - Dependency-free Rust executable, Cargo lockfile, rustfmt/Clippy settings, startup test.
 - Python and Rust GitHub Actions definitions with read-only repository permissions.
-- 100-day curriculum, mentoring rules, learning journal, and open-source policies.
+- 100-day curriculum, mentoring workflow with in-chat evaluations, and open-source policies.
 - Python-training/Rust-serving architecture, planned endpoints, ML and ONNX standards.
 
-### Known blockers
+### Current scope
 
-- Python 3.12 installation and dependency locking/checks require working network access.
-- GitHub CLI authentication/API reachability and publication remain unverified/blocked.
-- No dataset acquisition, model experiment, API implementation, or deployment has occurred.
+- Day 001 setup, public repository, and initial CI run are complete; learner evaluation responses remain pending in chat.
+- No dataset acquisition, model experiment, REST API implementation, or deployment has occurred.

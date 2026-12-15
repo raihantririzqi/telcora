@@ -1,8 +1,8 @@
 # Contributing to Telcora
 
-This is a paced educational project. Read `AGENTS.md`, `ROADMAP.md`, the requested
-entry in `docs/roadmap.md`, and the latest journal before proposing changes. Do not
-implement future days without an explicit request. Discuss larger changes in an
+This is a paced educational project. Read `AGENTS.md`, `ROADMAP.md`, and the requested
+entry in `docs/roadmap.md` before proposing changes. Do not implement future days
+without an explicit request. Discuss larger changes in an
 issue after repository publication; prefer one focused pull request per learning
 outcome. Public contribution links are not advertised before the repository exists.
 
@@ -15,7 +15,8 @@ outcome. Public contribution links are not advertised before the repository exis
    tests for new functions and regressions. Use synthetic data fixtures.
 4. Run `make format`, `make api-format`, `make check`, and
    `uv run --locked pre-commit run --all-files` before committing.
-5. Update the journal, relevant documentation, and roadmap status with real evidence.
+5. Update relevant documentation and roadmap status with real evidence. Learning
+   check-ins happen in chat; no personal journals are maintained.
 6. Review `git diff`, staged files, data/secret exclusions, and the current Git remote.
 7. Commit meaningful work; do not create empty commits or manipulate commit dates.
    Push only with the user's authorization when acting as an assistant.

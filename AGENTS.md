@@ -13,7 +13,7 @@ foundation, not the REST API. No model, dataset, endpoint, or dashboard is claim
 ## Mandatory context before every task
 
 1. Read `ROADMAP.md` and identify the requested day and acceptance criteria.
-2. Check `docs/daily-progress/` and read the latest actual journal.
+2. Check the current progress and completed checklists in `docs/roadmap.md` and the latest conversation context.
 3. Read the requested day's plan in `docs/roadmap.md` and applicable learning notes.
 4. Inspect Git status and diff. Preserve unrelated user changes and local files.
 5. Explain the concept, learning objective, and current implementation boundary in
@@ -94,9 +94,9 @@ Push only with user authorization. Do not stage unrelated files.
 4. Implement in reviewable steps only if requested by scope.
 5. Explain changed files and connect implementation to the concept.
 6. Run meaningful tests and quality checks; give factual results.
-7. Ask five evaluation questions and leave answers pending until the learner responds.
-8. Update the day's journal with work, evidence, blockers, and answers.
-9. Update progress/roadmap only to match verified completion; never mark mastery.
+7. Ask five evaluation questions in chat and assess the learner's responses there.
+8. Update the roadmap checklist/status only from verified work; do not create a personal journal.
+9. Never claim learner mastery without evidence; keep progress accurate.
 10. Review diff/staged files/secrets. Commit and push only when already authorized.
 
 ## Day 001 state at setup

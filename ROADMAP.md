@@ -2,7 +2,7 @@
 
 **Progress: 0/100 days verified complete (0%).** Day 001 is in progress; local
 Python and Rust checks passed. The public GitHub repository, `main` push, CI run, and
-repository Topics are verified. See [the Day 001 journal](docs/daily-progress/day-001.md).
+repository Topics are verified. The day-by-day roadmap is the progress tracker; learning evaluations happen in chat.
 
 | Days | Phase | Learning outcome |
 | --- | --- | --- |
@@ -52,6 +52,7 @@ its own evidence and authorization.
 
 ## Progress tracking
 
-Only Day 001's journal and a reusable template are created. A day becomes complete
-when its acceptance criteria and evidence are recorded. Completion is not a claim of
-learner mastery. See [`docs/daily-progress/`](docs/daily-progress/) for evidence.
+The roadmap is the single progress tracker; no personal daily journals are maintained.
+A day becomes complete when its acceptance criteria and evidence are verified, and
+the learner completes the evaluation in chat. Completion is not a claim of mastery.
+See [`docs/roadmap.md`](docs/roadmap.md) for daily plans and checklists.

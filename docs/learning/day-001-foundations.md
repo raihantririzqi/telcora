@@ -47,7 +47,7 @@ Python learns parameters from training data; Rust will apply frozen parameters t
 validated requests. Re-fitting a scaler in Rust changes the model's input meaning.
 ONNX support and numerical parity must be demonstrated, not assumed.
 
-## Evaluation questions
+## Questions for in-chat review
 
 1. How do a dependency manifest, lockfile, and virtual environment differ?
 2. Why does the Python smoke test import the installed package without changing sys.path?
@@ -55,4 +55,5 @@ ONNX support and numerical parity must be demonstrated, not assumed.
 4. How does ownership differ from copying a reference in JavaScript, PHP, or Dart?
 5. Why separate training from inference, and what would go wrong if serving re-fits preprocessing?
 
-Learner answers are pending. No understanding or mastery is inferred.
+Discuss these questions in chat; answers are not stored in this repository. Understanding
+or mastery is not inferred until the learner explains the concepts.
