@@ -104,7 +104,7 @@ Push only with user authorization. Do not stage unrelated files.
 The stable Rust toolchain, rustfmt, Clippy, Python 3.12, and uv development
 dependencies are installed. `make check`, the API Make targets, and pre-commit checks
 passed locally. The user created and pushed the public repository from Terminal;
-provided verification confirms remote `main` matches the local HEAD and the CI run
-passed. GitHub Topics have not been verified. Do not claim topics or later CI runs
-without evidence. The user's Terminal credential is not available in this execution
-context.
+provided verification confirms remote `main` matches the local HEAD, the CI workflow
+passed, and all 13 GitHub Topics were returned by the topics API. Do not claim later
+CI runs without evidence. The user's Terminal credential is not available in this
+execution context.

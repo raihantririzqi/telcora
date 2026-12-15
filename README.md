@@ -6,7 +6,7 @@
   <img src="https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white" alt="Python 3.12">
   <img src="https://img.shields.io/badge/Rust-stable-CE422B?logo=rust&logoColor=white" alt="Rust stable">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-green" alt="MIT source license"></a>
-  <a href=".github/workflows/ci.yml"><img src="https://img.shields.io/badge/GitHub_Actions-not_run-lightgrey?logo=githubactions&logoColor=white" alt="GitHub Actions has not run"></a>
+  <a href="https://github.com/raihantrizqi/telcora/actions/workflows/ci.yml"><img src="https://github.com/raihantrizqi/telcora/actions/workflows/ci.yml/badge.svg?branch=main" alt="GitHub Actions CI status"></a>
   <img src="https://img.shields.io/badge/Status-Day_001_in_progress-orange" alt="Day 001 in progress">
   <a href="docs/roadmap.md"><img src="https://img.shields.io/badge/100_Days_of_ML-0%2F100-blue" alt="0 of 100 days verified complete"></a>
 </p>
@@ -19,7 +19,7 @@ This is an educational and research project, not a production-ready service.
 > **Verified progress:** 0/100 days complete (0%). Day 001 is in progress.
 > Current phase: Project Initialization. Python 3.12 and `uv.lock` are ready;
 > local Python/Rust checks pass. The public GitHub repository and `main` push are
-> verified, and its CI run passed. Topics have not been verified. No dataset has been downloaded. No model,
+> verified, and its CI run passed. All 13 repository Topics are verified. No dataset has been downloaded. No model,
 > prediction endpoint, benchmark, or dashboard is implemented.
 > See the [Day 001 evidence and blockers](docs/daily-progress/day-001.md).
 
