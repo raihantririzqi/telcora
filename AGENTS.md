@@ -14,7 +14,7 @@ foundation, not the REST API. No model, dataset, endpoint, or dashboard is claim
 
 1. Read `ROADMAP.md` and identify the requested day and acceptance criteria.
 2. Check the current progress and completed checklists in `docs/roadmap.md` and the latest conversation context.
-3. Read the requested day's plan in `docs/roadmap.md` and applicable learning notes.
+3. Read the requested day's checklist, acceptance criteria and linked evidence in `docs/roadmap.md`.
 4. Inspect Git status and diff. Preserve unrelated user changes and local files.
 5. Explain the concept, learning objective, and current implementation boundary in
    Indonesian before editing. Repository code, comments, docs, and commits are English.
@@ -31,8 +31,8 @@ its values to the code. When teaching Rust, explain ownership, borrowing, lifeti
 references, structs, enums, pattern matching, traits, generics, Result/Option, error
 handling, async/await, concurrency, and memory safety as they become relevant.
 Compare JavaScript, PHP, or Dart if that reduces confusion. Prefer short, readable,
-typed examples over abstractions. Do not claim the learner understands a concept
-without their explanation or evaluation evidence.
+typed examples over abstractions. Track completed work separately from any claim
+about the learner's understanding.
 
 ## Engineering standards
 
@@ -45,8 +45,7 @@ by real behavior. Do not create stub endpoint trees or false implementations.
 Add meaningful tests for behavior introduced when the task requests implementation.
 Run checks requested by the task or repository workflow and report exact outcomes;
 never claim an unrun check passed. Update relevant docs after a change. Update current
-day status only from acceptance evidence, and do not interpret generated notes as
-proof of learning mastery.
+day status only from acceptance evidence. A checked task alone does not prove mastery.
 
 ## ML, data, and inference standards
 
@@ -94,8 +93,11 @@ Push only with user authorization. Do not stage unrelated files.
 4. Implement in reviewable steps only if requested by scope.
 5. Explain changed files and connect implementation to the concept.
 6. Run meaningful tests and quality checks; give factual results.
-7. Ask five evaluation questions in chat and assess the learner's responses there.
-8. Update the roadmap checklist/status only from verified work; do not create a personal journal.
+7. Track each verified task in `docs/roadmap.md`. Keep pending items unchecked.
+   Mark the day complete when its deliverables and acceptance criteria are verified.
+8. Use the checklist as the only daily tracker. Do not create separate daily
+   study files or journals. Preserve technical reports
+   required for data provenance, experiments, architecture and release decisions.
 9. Never claim learner mastery without evidence; keep progress accurate.
 10. Review diff/staged files/secrets. Commit and push only when already authorized.
 

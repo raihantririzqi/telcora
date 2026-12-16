@@ -9,10 +9,15 @@ All notable changes are recorded here. No release has been published.
 - Day 001 Python package layout, smoke test, uv/Ruff/Pytest/pre-commit configuration.
 - Dependency-free Rust executable, Cargo lockfile, rustfmt/Clippy settings, startup test.
 - Python and Rust GitHub Actions definitions with read-only repository permissions.
-- 100-day curriculum, mentoring workflow with in-chat evaluations, and open-source policies.
+- 100-day curriculum, checklist-based mentoring workflow and open-source policies.
+- Day 002 synthetic billing exercises with 15 assertions and a Pytest check for output and scope.
 - Python-training/Rust-serving architecture, planned endpoints, ML and ONNX standards.
+
+### Changed
+
+- Consolidated daily tasks and acceptance criteria in the [100-day checklist](docs/roadmap.md).
 
 ### Current scope
 
-- Day 001 setup, public repository, and initial CI run are complete; learner evaluation responses remain pending in chat.
+- Days 001 and 002 are complete. Local checks cover the workspace and billing exercises.
 - No dataset acquisition, model experiment, REST API implementation, or deployment has occurred.

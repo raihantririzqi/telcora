@@ -15,8 +15,9 @@ outcome. Public contribution links are not advertised before the repository exis
    tests for new functions and regressions. Use synthetic data fixtures.
 4. Run `make format`, `make api-format`, `make check`, and
    `uv run --locked pre-commit run --all-files` before committing.
-5. Update relevant documentation and roadmap status with real evidence. Learning
-   check-ins happen in chat; no personal journals are maintained.
+5. Tick verified items in the [daily checklist](docs/roadmap.md) and update
+   relevant technical documentation. Mark the day complete only after verifying
+   all its tasks and acceptance criteria.
 6. Review `git diff`, staged files, data/secret exclusions, and the current Git remote.
 7. Commit meaningful work; do not create empty commits or manipulate commit dates.
    Push only with the user's authorization when acting as an assistant.

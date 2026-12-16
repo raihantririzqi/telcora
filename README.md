@@ -13,12 +13,11 @@ customer segmentation, explainable AI, and customer intelligence in telecommunic
 **Python trains models; Rust serves predictions; Next.js will present results.**
 This is an educational and research project, not a production-ready service.
 
-> **Verified progress:** 0/100 days complete (0%). Day 001 is in progress.
-> Current phase: Project Initialization. Python 3.12 and `uv.lock` are ready;
-> local Python/Rust checks pass. The public GitHub repository and `main` push are
-> verified, and its CI run passed. All 13 repository Topics are verified. No dataset has been downloaded. No model,
-> prediction endpoint, benchmark, or dashboard is implemented.
-> See the [Day 001 plan and current progress](docs/roadmap.md).
+> **[Daily checklists and verified progress](docs/roadmap.md)**
+>
+> The workspace includes Python 3.12, a Rust startup check and synthetic billing
+> exercises. The initial CI run passed. No dataset has been downloaded. No model,
+> prediction endpoint, benchmark or dashboard is implemented.
 
 ## Table of contents
 
@@ -217,6 +216,7 @@ telcora/
 ├── .github/               # CI, issue forms, pull request template
 ├── configs/               # Future experiment configuration
 ├── data/                  # Local raw/interim/processed/external data + policy
+├── exercises/             # Python exercises using synthetic inputs
 ├── notebooks/             # Future exploratory work; conventions now
 ├── src/telcora/          # Python package; future data/features/models/etc.
 ├── api/                   # Rust binary, Cargo.lock, startup test, backend plan
@@ -224,11 +224,10 @@ telcora/
 ├── models/                # Ignored fitted/exported artifacts
 ├── reports/figures/        # Reviewed analysis outputs, when produced
 ├── scripts/               # Future small developer utilities
-├── tests/                 # Python import/package smoke test
+├── tests/                 # Python package and billing exercise tests
 ├── docs/architecture/      # Decisions, endpoint plan, ML/inference standards
 ├── docs/experiments/       # Future evidence-backed experiment reports
-├── docs/learning/          # Learning concepts and evaluation questions
-├── docs/roadmap.md         # Detailed Days 001–100
+├── docs/roadmap.md         # Daily checklists and verified progress for Days 001–100
 ├── AGENTS.md              # Mentor and engineering workflow
 ├── pyproject.toml         # Python package and tool configuration
 ├── rust-toolchain.toml     # Stable Rust + formatter/linter components
@@ -319,21 +318,16 @@ flowchart LR
     D6 --> D7[091–100 MLOps testing release]
 ```
 
-Each day is scoped for approximately 45–90 minutes, with a learning objective,
-concepts, mathematics where relevant, implementation, checklist, expected files,
-acceptance criteria, references, and a recommended Conventional Commit. Larger
-product features are explicitly deferred beyond Day 100.
+Allow 45–90 minutes per checklist. Each day has a goal, practical tasks and
+checks for the expected results. Larger product features remain beyond Day 100.
 
 ## Daily learning progress
 
-| Day | Topic | Status | Evidence |
-| --- | --- | --- | --- |
-| 001 | Project initialization: Python + Rust | In progress; learner evaluation in chat pending | [Plan](docs/roadmap.md) |
-| 002–100 | Scheduled learning work | Planned, not started | [Daily roadmap](docs/roadmap.md) |
-
-Completion means the day's acceptance criteria are verified and the learner completes
-the evaluation in chat. It does not imply mastery. The roadmap tracks progress; no
-personal daily journals are created.
+The [100 daily checklists](docs/roadmap.md) track verified tasks and acceptance
+criteria. [Day 001 – workspace setup](docs/roadmap.md#day-001--initialize-the-learning-workspace)
+and [Day 002 – Python exercises](docs/roadmap.md#day-002--python-values-and-functions)
+are complete. Run `uv run --locked python exercises/day_002_values_functions.py`
+to see the synthetic billing example and run its 15 assertions.
 
 ## Contribution guidelines
 

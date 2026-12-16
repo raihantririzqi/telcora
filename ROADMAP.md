@@ -1,8 +1,9 @@
 # Telcora — 100 Days of Machine Learning
 
-**Progress: 0/100 days verified complete (0%).** Day 001 is in progress; local
-Python and Rust checks passed. The public GitHub repository, `main` push, CI run, and
-repository Topics are verified. The day-by-day roadmap is the progress tracker; learning evaluations happen in chat.
+**[View verified progress and daily checklists](docs/roadmap.md)**
+
+[Day 001 – workspace setup](docs/roadmap.md#day-001--initialize-the-learning-workspace) ·
+[Day 002 – Python exercises](docs/roadmap.md#day-002--python-values-and-functions)
 
 | Days | Phase | Learning outcome |
 | --- | --- | --- |
@@ -27,9 +28,8 @@ repository Topics are verified. The day-by-day roadmap is the progress tracker; 
 | 091–095 | Docker, CI/CD, MLOps, monitoring | Reproducible local operations and drift simulation |
 | 096–100 | Integration, readiness, docs, release | Evidence-backed educational MVP release |
 
-The 100 daily plans include objectives, concepts, mathematics, implementation, files,
-acceptance criteria, estimated time, references, recommended commits, and status:
-[open the complete day-by-day curriculum](docs/roadmap.md). Target 45–90 minutes a day.
+Allow 45–90 minutes per day. Use the daily checklist for tasks, examples,
+deliverables, acceptance checks and references.
 
 ## Product priority and scope
 
@@ -52,7 +52,6 @@ its own evidence and authorization.
 
 ## Progress tracking
 
-The roadmap is the single progress tracker; no personal daily journals are maintained.
-A day becomes complete when its acceptance criteria and evidence are verified, and
-the learner completes the evaluation in chat. Completion is not a claim of mastery.
-See [`docs/roadmap.md`](docs/roadmap.md) for daily plans and checklists.
+Track progress only in [`docs/roadmap.md`](docs/roadmap.md). Check off verified
+tasks individually. Mark the day complete when its deliverables and acceptance
+criteria are verified.
