@@ -42,3 +42,60 @@ def calculate_total_charges(monthly_charge: int, tenure_months: int) -> int:
 result = calculate_total_charges(150_000, 24)
 
 print(result)
+
+
+# Exercise 05 — Calculate Annual Charges
+def calculate_annual_charges(monthly_charge: int) -> int:
+    return monthly_charge * 12
+
+
+print(calculate_annual_charges(100_000))
+
+
+# Exercise 06: Calculate Discount
+def calculate_discount(monthly_charge: int, discount_rate: float) -> float:
+    return monthly_charge * discount_rate
+
+
+print(calculate_discount(150_000, 0.10))
+
+
+# Exercise 07: Calculate Net Charges
+def calculate_net_charges(monthly_charge: int, discount_rate: float) -> float:
+    discount = calculate_discount(monthly_charge, discount_rate)
+
+    return monthly_charge - discount
+
+
+print(calculate_net_charges(150_000, 0.10))
+
+
+# Exercise 08: Convert Months to Years
+def convert_months_to_years(tenure_months: int) -> float:
+    return tenure_months / 12
+
+
+print(convert_months_to_years(18))
+
+# Exercise 09: Scope and Immutability
+monthly_charge = 150_000
+
+
+def change_charge(charge: int) -> int:
+    charge = 200_000
+    return charge
+
+
+new_charge = change_charge(monthly_charge)
+
+print(monthly_charge)
+print(new_charge)
+
+# Exercise 10: Pure Functions and Testing
+assert calculate_total_charges(150000, 24) == 3600000
+assert calculate_annual_charges(150000) == 1800000
+assert calculate_discount(150000, 0.10) == 15000.0
+assert calculate_net_charges(150000, 0.10) == 135000.0
+assert convert_months_to_years(24) == 2.0
+
+print("All tests passed!")
