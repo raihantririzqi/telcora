@@ -18,3 +18,19 @@ print(customers[1]["plan"])
 
 for customer in customers:
     print(customer["customer_id"])
+
+# Exercise 02: Tuple
+customer_plan = ("C001", "Basic")
+
+print(customer_plan)
+print(type(customer_plan))
+
+print(customer_plan[0])
+print(customer_plan[1])
+
+customer_plan = (customer_1["customer_id"], customer_1["plan"])
+
+customer_id, plan = customer_plan
+
+print(customer_id)
+print(plan)
