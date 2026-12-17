@@ -48,3 +48,27 @@ unique_plans = set(plans)
 print(unique_plans)
 
 print(len(unique_plans))
+
+# Exercise 04: Identity vs Equality
+customer_a = {"customer_id": "C001", "plan": "Basic"}
+
+customer_b = {"customer_id": "C001", "plan": "Basic"}
+
+print(customer_a == customer_b)
+print(customer_a is customer_b)
+
+customer_c = customer_a
+
+print(customer_a == customer_c)
+print(customer_a is customer_c)
+
+customer_c["plan"] = "Premium"
+
+print(customer_a)
+print(customer_b)
+print(customer_c)
+
+customer_d = customer_a.copy()
+
+print(customer_a == customer_d)
+print(customer_a is customer_d)
