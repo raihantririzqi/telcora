@@ -34,3 +34,17 @@ customer_id, plan = customer_plan
 
 print(customer_id)
 print(plan)
+
+# Exercise 03: Set
+plans: list[str] = []
+
+for customer in customers:
+    plans.append(customer["plan"])
+
+print(plans)
+
+unique_plans = set(plans)
+
+print(unique_plans)
+
+print(len(unique_plans))
