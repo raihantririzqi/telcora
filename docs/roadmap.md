@@ -153,7 +153,7 @@ Work through [the Day 004 exercise](../exercises/day_004_control_flow.py) using 
 **Concepts** · Boolean logic, loop invariants.
 
 - [x] **01** Add boolean `is_active` values. C001 and C003 are active. C002 is inactive.
-- [ ] **02** Use a `for` loop and `if/else` in `count_subscriptions`. Return active and inactive counts in that order. After each iteration their sum should equal the number of records processed.
+- [x] **02** Use a `for` loop and `if/else` in `count_subscriptions`. Return active and inactive counts in that order. After each iteration their sum should equal the number of records processed.
 - [ ] **03** Use a list comprehension in `select_active` to return the active records in input order. Expect C001 and C003 for the mixed example.
 - [ ] **04** Add assertions for each example. The counts must sum to the input length and the number of selected records must match the active count.
 - [ ] **Acceptance criteria** · Verify counts of `(0, 0)` for empty input, `(0, 1)` for C002 alone and `(2, 1)` for the mixed input. Check the selected records in all three cases.
