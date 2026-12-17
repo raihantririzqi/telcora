@@ -146,18 +146,19 @@ Python tutorial: data structures.
 
 ## Day 004 — Control flow and comprehensions
 
-**Status** · Planned
+**Status** · In progress
 
-Express branching and iteration clearly.
+Work through [the Day 004 exercise](../exercises/day_004_control_flow.py) using the three synthetic subscriptions from Day 003.
 
 **Concepts** · Boolean logic, loop invariants.
 
-- [ ] Write an if/else branch to count active and inactive subscriptions.
-- [ ] Use a comprehension to select active records and compare its length with the loop count.
-- [ ] Test an empty list, a single inactive subscription and a mixed list. Check that the two counts sum to the input size.
-- [ ] **Acceptance criteria** · Edge cases and empty input are handled.
+- [x] **01** Add boolean `is_active` values. C001 and C003 are active. C002 is inactive.
+- [ ] **02** Use a `for` loop and `if/else` in `count_subscriptions`. Return active and inactive counts in that order. After each iteration their sum should equal the number of records processed.
+- [ ] **03** Use a list comprehension in `select_active` to return the active records in input order. Expect C001 and C003 for the mixed example.
+- [ ] **04** Add assertions for each example. The counts must sum to the input length and the number of selected records must match the active count.
+- [ ] **Acceptance criteria** · Verify counts of `(0, 0)` for empty input, `(0, 1)` for C002 alone and `(2, 1)` for the mixed input. Check the selected records in all three cases.
 
-**Deliverable** · Small script and tests.
+**Deliverable** · A working script and tests. Run `uv run --locked python exercises/day_004_control_flow.py` to check the examples, then run `make check`.
 
 <details>
 <summary>References and suggested commit</summary>
