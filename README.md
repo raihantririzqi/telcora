@@ -324,10 +324,15 @@ checks for the expected results. Larger product features remain beyond Day 100.
 ## Daily learning progress
 
 The [100 daily checklists](docs/roadmap.md) track verified tasks and acceptance
-criteria. [Day 001 – workspace setup](docs/roadmap.md#day-001--initialize-the-learning-workspace)
-and [Day 002 – Python exercises](docs/roadmap.md#day-002--python-values-and-functions)
-are complete. Run `uv run --locked python exercises/day_002_values_functions.py`
-to see the synthetic billing example and run its 15 assertions.
+criteria. [Day 001 – workspace setup](docs/roadmap.md#day-001--initialize-the-learning-workspace),
+[Day 002 – Python exercises](docs/roadmap.md#day-002--python-values-and-functions)
+and [Day 003 – Python collections](docs/roadmap.md#day-003--python-collections)
+are complete. Run the billing and collection exercises from the project root.
+
+```sh
+uv run --locked python exercises/day_002_values_functions.py
+uv run --locked python exercises/day_003_collections.py
+```
 
 ## Contribution guidelines
 

@@ -72,3 +72,27 @@ customer_d = customer_a.copy()
 
 print(customer_a == customer_d)
 print(customer_a is customer_d)
+
+# Exercise 05: Verification
+plans_list = ["Basic", "Premium", "Ultra"]
+plans_set = {"Basic", "Premium", "Ultra"}
+
+print("Ultra" in plans_list)
+print("Ultra" in plans_set)
+
+print(hash("Basic"))
+print(hash("Premium"))
+print(hash("Ultra"))
+
+print(hash("C001"))
+print(hash(100_000))
+print(hash(("C001", "Basic")))
+
+assert len(customers) == 3
+assert customers[0]["customer_id"] == "C001"
+
+assert len(unique_plans) == 2
+assert "Basic" in unique_plans
+assert "Premium" in unique_plans
+
+print("All tests passed!")

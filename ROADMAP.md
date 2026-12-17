@@ -3,7 +3,8 @@
 **[View verified progress and daily checklists](docs/roadmap.md)**
 
 [Day 001 – workspace setup](docs/roadmap.md#day-001--initialize-the-learning-workspace) ·
-[Day 002 – Python exercises](docs/roadmap.md#day-002--python-values-and-functions)
+[Day 002 – Python exercises](docs/roadmap.md#day-002--python-values-and-functions) ·
+[Day 003 – Python collections](docs/roadmap.md#day-003--python-collections)
 
 | Days | Phase | Learning outcome |
 | --- | --- | --- |

@@ -1,8 +1,8 @@
 # 100-day learning roadmap
 
-**Verified progress** · 2/100 days complete (2%) · Days 001 and 002 completed
+**Verified progress** · 3/100 days complete (3%) · Days 001–003 completed
 
-[Day 001 checklist](#day-001--initialize-the-learning-workspace) · [Day 002 checklist](#day-002--python-values-and-functions) · [Phase overview](../ROADMAP.md)
+[Day 001 checklist](#day-001--initialize-the-learning-workspace) · [Day 002 checklist](#day-002--python-values-and-functions) · [Day 003 checklist](#day-003--python-collections) · [Phase overview](../ROADMAP.md)
 
 <details>
 <summary>Jump to any day</summary>
@@ -120,18 +120,20 @@ Use [the Python exercise file](../exercises/day_002_values_functions.py) to prac
 
 ## Day 003 — Python collections
 
-**Status** · Planned
+**Status** · Completed
 
-Choose list, tuple, set, and dict appropriately.
+Choose a collection for each task using three synthetic subscriptions.
 
 **Concepts** · Hashing, identity versus equality, complexity intuition.
 
-- [ ] Represent three synthetic subscriptions as dictionaries in a list. Include a repeated plan.
-- [ ] Use a tuple for a fixed pair of fields and a set for unique plans.
-- [ ] Predict the unique count, compare it with the result and explain why two equal records can be different objects.
-- [ ] **Acceptance criteria** · Expected transformations are checked manually.
+- [x] **01** Store three dictionaries in a list. Check that C001 and C003 use Basic and C002 uses Premium.
+- [x] **02** Pair the first customer ID and plan in a tuple. Unpack it and check for `("C001", "Basic")`.
+- [x] **03** Predict two unique plans from Basic, Premium, Basic. Verify that the set contains exactly Basic and Premium.
+- [x] **04** Compare equality and identity. Two separately created dictionaries have equal contents but distinct identities. Changing `customer_c` changes `customer_a` because both names refer to the same dictionary. The copy is equal but distinct.
+- [x] **05** Check membership of Ultra in both collections, inspect hashes and run the five assertions. List membership scans up to n items. Set membership uses hashing and takes constant time on average.
+- [x] **Acceptance criteria** · Manually compare the list, tuple, set and identity results with the expectations above. Set display order and string hash values can vary between runs.
 
-**Deliverable** · Collection exercises with expected transformations.
+**Deliverable** · [Collection exercises 01–05](../exercises/day_003_collections.py) and [checks for the transformations](../tests/test_day_003.py).
 
 <details>
 <summary>References and suggested commit</summary>
