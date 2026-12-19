@@ -99,3 +99,13 @@ active, inactive = count_subscriptions(customers)
 
 print(active)
 print(inactive)
+
+
+# Exercise 03 — List comprehension
+def select_active(records: list[Customer]) -> list[Customer]:
+    """Return active subscriptions in input order."""
+    return [customer for customer in records if customer["is_active"]]
+
+
+active_customers = select_active(customers)
+print("Active customers:", [customer["customer_id"] for customer in active_customers])
