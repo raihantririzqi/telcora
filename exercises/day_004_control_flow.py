@@ -109,3 +109,21 @@ def select_active(records: list[Customer]) -> list[Customer]:
 
 active_customers = select_active(customers)
 print("Active customers:", [customer["customer_id"] for customer in active_customers])
+
+# Exercise 04 — Check the counts and selection against the same inputs.
+cases = [
+    ([], (0, 0), []),
+    ([customer_2], (0, 1), []),
+    (customers, (2, 1), [customer_1, customer_3]),
+]
+
+for records, expected_counts, expected_active in cases:
+    active_count, inactive_count = count_subscriptions(records)
+    selected = select_active(records)
+
+    assert (active_count, inactive_count) == expected_counts
+    assert selected == expected_active
+    assert active_count + inactive_count == len(records)
+    assert len(selected) == active_count
+
+print("All three subscription examples passed.")

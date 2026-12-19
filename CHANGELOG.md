@@ -11,6 +11,7 @@ All notable changes are recorded here. No release has been published.
 - Python and Rust GitHub Actions definitions with read-only repository permissions.
 - 100-day curriculum, checklist-based mentoring workflow and open-source policies.
 - Day 002 synthetic billing exercises with 15 assertions and a Pytest check for output and scope.
+- Day 004 subscription filtering and checks for empty, inactive, mixed and all-active inputs.
 - Python-training/Rust-serving architecture, planned endpoints, ML and ONNX standards.
 
 ### Changed
@@ -19,5 +20,5 @@ All notable changes are recorded here. No release has been published.
 
 ### Current scope
 
-- Days 001 and 002 are complete. Local checks cover the workspace and billing exercises.
+- Days 001–004 are complete. Local checks cover the workspace and Python exercises.
 - No dataset acquisition, model experiment, REST API implementation, or deployment has occurred.

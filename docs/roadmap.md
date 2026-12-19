@@ -1,8 +1,8 @@
 # 100-day learning roadmap
 
-**Verified progress** · 3/100 days complete (3%) · Days 001–003 completed
+**Verified progress** · 4/100 days complete (4%) · Days 001–004 completed
 
-[Day 001 checklist](#day-001--initialize-the-learning-workspace) · [Day 002 checklist](#day-002--python-values-and-functions) · [Day 003 checklist](#day-003--python-collections) · [Phase overview](../ROADMAP.md)
+[Day 001 checklist](#day-001--initialize-the-learning-workspace) · [Day 002 checklist](#day-002--python-values-and-functions) · [Day 003 checklist](#day-003--python-collections) · [Day 004 checklist](#day-004--control-flow-and-comprehensions) · [Phase overview](../ROADMAP.md)
 
 <details>
 <summary>Jump to any day</summary>
@@ -146,7 +146,7 @@ Python tutorial: data structures.
 
 ## Day 004 — Control flow and comprehensions
 
-**Status** · In progress
+**Status** · Completed
 
 Work through [the Day 004 exercise](../exercises/day_004_control_flow.py) using the three synthetic subscriptions from Day 003.
 
@@ -155,10 +155,12 @@ Work through [the Day 004 exercise](../exercises/day_004_control_flow.py) using 
 - [x] **01** Add boolean `is_active` values. C001 and C003 are active. C002 is inactive.
 - [x] **02** Use a `for` loop and `if/else` in `count_subscriptions`. Return active and inactive counts in that order. After each iteration their sum should equal the number of records processed.
 - [x] **03** Use a list comprehension in `select_active` to return the active records in input order. Expect C001 and C003 for the mixed example.
-- [ ] **04** Add assertions for each example. The counts must sum to the input length and the number of selected records must match the active count.
-- [ ] **Acceptance criteria** · Verify counts of `(0, 0)` for empty input, `(0, 1)` for C002 alone and `(2, 1)` for the mixed input. Check the selected records in all three cases.
+- [x] **04** Add assertions for each example. The counts must sum to the input length and the number of selected records must match the active count.
+- [x] **Acceptance criteria** · Verify counts of `(0, 0)` for empty input, `(0, 1)` for C002 alone and `(2, 1)` for the mixed input. Check the selected records in all three cases.
 
 **Deliverable** · A working script and tests. Run `uv run --locked python exercises/day_004_control_flow.py` to check the examples, then run `make check`.
+
+**Evidence** · [The subscription test](../tests/test_day_004.py) runs the three examples and checks an all-active list in reverse ID order with a different plan.
 
 <details>
 <summary>References and suggested commit</summary>
