@@ -327,13 +327,15 @@ The [100 daily checklists](docs/roadmap.md) track verified tasks and acceptance
 criteria. [Day 001 – workspace setup](docs/roadmap.md#day-001--initialize-the-learning-workspace),
 [Day 002 – Python exercises](docs/roadmap.md#day-002--python-values-and-functions),
 [Day 003 – Python collections](docs/roadmap.md#day-003--python-collections),
-and [Day 004 – Control flow](docs/roadmap.md#day-004--control-flow-and-comprehensions)
+[Day 004 – Control flow](docs/roadmap.md#day-004--control-flow-and-comprehensions)
+and [Day 005 – Modules and exceptions](docs/roadmap.md#day-005--modules-imports-and-exceptions)
 are complete. Run the exercises from the project root.
 
 ```sh
 uv run --locked python exercises/day_002_values_functions.py
 uv run --locked python exercises/day_003_collections.py
 uv run --locked python exercises/day_004_control_flow.py
+uv run --locked python exercises/day_005_modules_imports_exceptions.py
 ```
 
 ## Contribution guidelines

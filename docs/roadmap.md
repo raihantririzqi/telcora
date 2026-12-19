@@ -1,8 +1,8 @@
 # 100-day learning roadmap
 
-**Verified progress** · 4/100 days complete (4%) · Days 001–004 completed
+**Verified progress** · 5/100 days complete (5%) · Days 001–005 completed
 
-[Day 001 checklist](#day-001--initialize-the-learning-workspace) · [Day 002 checklist](#day-002--python-values-and-functions) · [Day 003 checklist](#day-003--python-collections) · [Day 004 checklist](#day-004--control-flow-and-comprehensions) · [Phase overview](../ROADMAP.md)
+[Day 001 checklist](#day-001--initialize-the-learning-workspace) · [Day 002 checklist](#day-002--python-values-and-functions) · [Day 003 checklist](#day-003--python-collections) · [Day 004 checklist](#day-004--control-flow-and-comprehensions) · [Day 005 checklist](#day-005--modules-imports-and-exceptions) · [Phase overview](../ROADMAP.md)
 
 <details>
 <summary>Jump to any day</summary>
@@ -173,7 +173,7 @@ Python tutorial: control flow.
 
 ## Day 005 — Modules, imports, and exceptions
 
-**Status** · In progress
+**Status** · Completed
 
 Share the fixed-rate billing calculation between Days 002 and 005. The caller decides how to display results and handle an invalid duration.
 
@@ -181,10 +181,10 @@ Share the fixed-rate billing calculation between Days 002 and 005. The caller de
 
 - [x] **01** Move `calculate_total_charges` to [telcora.billing](../src/telcora/billing.py). Import it in both exercises and keep printing in the scripts.
 - [x] **02** Raise `ValueError` for negative months. Catch it in `show_total` and continue to the next example.
-- [ ] **03** Check that 24 months at Rp150,000 return Rp3,600,000, zero months return zero and a negative month count raises the expected exception.
-- [ ] **Acceptance criteria** · Run the exercise from outside the project with Python in isolated mode. The installed package imports without changing `sys.path`, and the zero-month example runs after the error.
+- [x] **03** Check that 24 months at Rp150,000 return Rp3,600,000, zero months return zero and a negative month count raises the expected exception.
+- [x] **Acceptance criteria** · Run the exercise from outside the project with Python in isolated mode. The installed package imports without changing `sys.path`, and the zero-month example runs after the error.
 
-**Deliverable** · [Day 005 exercise](../exercises/day_005_modules_imports_exceptions.py). Run `uv run --locked python exercises/day_005_modules_imports_exceptions.py`.
+**Deliverable** · [Day 005 exercise](../exercises/day_005_modules_imports_exceptions.py) and [billing and import tests](../tests/test_day_005.py). Run `uv run --locked python exercises/day_005_modules_imports_exceptions.py`.
 
 <details>
 <summary>References and suggested commit</summary>
