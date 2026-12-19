@@ -173,18 +173,18 @@ Python tutorial: control flow.
 
 ## Day 005 — Modules, imports, and exceptions
 
-**Status** · Planned
+**Status** · In progress
 
-Organize Python code and raise meaningful errors.
+Share the fixed-rate billing calculation between Days 002 and 005. The caller decides how to display results and handle an invalid duration.
 
 **Concepts** · Call stack and exception propagation.
 
-- [ ] Move a reusable calculation into an importable module and keep printing in the exercise script.
-- [ ] Raise a specific exception for a negative duration and handle it at the call site.
-- [ ] Import the installed package without modifying sys.path. Test the valid result and the exception.
-- [ ] **Acceptance criteria** · Imports work through installed package.
+- [x] **01** Move `calculate_total_charges` to [telcora.billing](../src/telcora/billing.py). Import it in both exercises and keep printing in the scripts.
+- [ ] **02** Raise `ValueError` for negative months. Catch it in `show_total` and continue to the next example.
+- [ ] **03** Check that 24 months at Rp150,000 return Rp3,600,000, zero months return zero and a negative month count raises the expected exception.
+- [ ] **Acceptance criteria** · Run the exercise from outside the project with Python in isolated mode. The installed package imports without changing `sys.path`, and the zero-month example runs after the error.
 
-**Deliverable** · Package exercises and tests.
+**Deliverable** · [Day 005 exercise](../exercises/day_005_modules_imports_exceptions.py). Run `uv run --locked python exercises/day_005_modules_imports_exceptions.py`.
 
 <details>
 <summary>References and suggested commit</summary>

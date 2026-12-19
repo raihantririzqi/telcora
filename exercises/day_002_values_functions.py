@@ -1,3 +1,5 @@
+from telcora.billing import calculate_total_charges
+
 # Exercise 01: Variables and Data Types
 customer_id: str = "TC-001"
 customer_name: str = "Alex"
@@ -35,12 +37,7 @@ print(net_charges)
 print(tenure_years)
 
 
-# Exercise 04: Calculate Total Charges
-def calculate_total_charges(monthly_charge: int, tenure_months: int) -> int:
-    total = monthly_charge * tenure_months
-    return total
-
-
+# Exercise 04: Calculate Total Charges using the shared function from Day 005
 result = calculate_total_charges(150_000, 24)
 
 print(result)
