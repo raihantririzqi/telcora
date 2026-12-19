@@ -180,7 +180,7 @@ Share the fixed-rate billing calculation between Days 002 and 005. The caller de
 **Concepts** · Call stack and exception propagation.
 
 - [x] **01** Move `calculate_total_charges` to [telcora.billing](../src/telcora/billing.py). Import it in both exercises and keep printing in the scripts.
-- [ ] **02** Raise `ValueError` for negative months. Catch it in `show_total` and continue to the next example.
+- [x] **02** Raise `ValueError` for negative months. Catch it in `show_total` and continue to the next example.
 - [ ] **03** Check that 24 months at Rp150,000 return Rp3,600,000, zero months return zero and a negative month count raises the expected exception.
 - [ ] **Acceptance criteria** · Run the exercise from outside the project with Python in isolated mode. The installed package imports without changing `sys.path`, and the zero-month example runs after the error.
 
