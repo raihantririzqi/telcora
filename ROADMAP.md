@@ -6,7 +6,8 @@
 [Day 002 – Python exercises](docs/roadmap.md#day-002--python-values-and-functions) ·
 [Day 003 – Python collections](docs/roadmap.md#day-003--python-collections) ·
 [Day 004 – Control flow](docs/roadmap.md#day-004--control-flow-and-comprehensions) ·
-[Day 005 – Modules and exceptions](docs/roadmap.md#day-005--modules-imports-and-exceptions)
+[Day 005 – Modules and exceptions](docs/roadmap.md#day-005--modules-imports-and-exceptions) ·
+[Day 006 – NumPy arrays](docs/roadmap.md#day-006--numpy-arrays)
 
 | Days | Phase | Learning outcome |
 | --- | --- | --- |

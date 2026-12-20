@@ -142,10 +142,10 @@ See the curated [official learning resources](docs/resources.md) for Python, ML,
 | Frontend | Reserved directory | Next.js, TypeScript, Tailwind CSS, shadcn/ui |
 | Storage/MLOps | CI definition | PostgreSQL, MLflow, DVC, Docker, GitHub Actions extensions |
 
-No FastAPI service is part of the primary architecture. Python runtime dependencies
-are empty on Day 001. Rust dependencies are empty. Jupyter will be added when the
-first notebook is needed. See the [Day 001 progress](docs/roadmap.md)
-before interpreting configured tools as installed tools.
+No FastAPI service is part of the primary architecture. Day 006 added NumPy as
+the first Python runtime dependency. Rust dependencies are empty. Jupyter will
+be added when the first notebook is needed. See the [daily checklists](docs/roadmap.md)
+for verified progress.
 
 ## System architecture
 
@@ -329,13 +329,15 @@ criteria. [Day 001 – workspace setup](docs/roadmap.md#day-001--initialize-the-
 [Day 003 – Python collections](docs/roadmap.md#day-003--python-collections),
 [Day 004 – Control flow](docs/roadmap.md#day-004--control-flow-and-comprehensions)
 and [Day 005 – Modules and exceptions](docs/roadmap.md#day-005--modules-imports-and-exceptions)
-are complete. Run the exercises from the project root.
+are complete. [Day 006 – NumPy arrays](docs/roadmap.md#day-006--numpy-arrays)
+is in progress. Run the exercises from the project root.
 
 ```sh
 uv run --locked python exercises/day_002_values_functions.py
 uv run --locked python exercises/day_003_collections.py
 uv run --locked python exercises/day_004_control_flow.py
 uv run --locked python exercises/day_005_modules_imports_exceptions.py
+uv run --locked python exercises/day_006_numpy_arrays.py
 ```
 
 ## Contribution guidelines

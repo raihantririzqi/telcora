@@ -2,7 +2,7 @@
 
 **Verified progress** · 5/100 days complete (5%) · Days 001–005 completed
 
-[Day 001 checklist](#day-001--initialize-the-learning-workspace) · [Day 002 checklist](#day-002--python-values-and-functions) · [Day 003 checklist](#day-003--python-collections) · [Day 004 checklist](#day-004--control-flow-and-comprehensions) · [Day 005 checklist](#day-005--modules-imports-and-exceptions) · [Phase overview](../ROADMAP.md)
+[Day 001 checklist](#day-001--initialize-the-learning-workspace) · [Day 002 checklist](#day-002--python-values-and-functions) · [Day 003 checklist](#day-003--python-collections) · [Day 004 checklist](#day-004--control-flow-and-comprehensions) · [Day 005 checklist](#day-005--modules-imports-and-exceptions) · [Day 006 checklist](#day-006--numpy-arrays) · [Phase overview](../ROADMAP.md)
 
 <details>
 <summary>Jump to any day</summary>
@@ -197,23 +197,23 @@ Python tutorial: modules and errors/exceptions.
 
 ## Day 006 — NumPy arrays
 
-**Status** · Planned
+**Status** · In progress
 
 Use dimensions, dtypes, indexing, and vectorized arithmetic.
 
 **Concepts** · Vectors, matrices, broadcasting.
 
-- [ ] Create a 3 × 2 NumPy array of synthetic monthly charges and durations.
-- [ ] Inspect its shape and dtype. Multiply each column by a different factor using broadcasting.
-- [ ] Compute the first row by hand and compare both values and the output shape.
+- [x] **01** Convert the three synthetic rows to a 3 × 2 array of integers. Inspect its shape and dtype. Read the second customer's tenure by indexing the array.
+- [ ] **02** Use broadcasting to discount each monthly charge by 10% and double each duration. Keep the original array unchanged.
+- [ ] **03** Compute the first adjusted row by hand. Check both values and verify that the output shape matches the input.
 - [ ] **Acceptance criteria** · Shapes and expected arithmetic are explained.
 
-**Deliverable** · Notebook or Python exercise.
+**Deliverable** · [Day 006 exercise](../exercises/day_006_numpy_arrays.py). Run `uv run --locked python exercises/day_006_numpy_arrays.py`.
 
 <details>
 <summary>References and suggested commit</summary>
 
-NumPy quickstart.
+[NumPy quickstart](https://numpy.org/doc/stable/user/quickstart.html)
 
 `feat: day-006 numpy arrays`
 
