@@ -23,3 +23,16 @@ print("Original:", subscriptions)
 print("Shape:", subscriptions.shape)
 print("Original dtype:", subscriptions.dtype)
 print("Second customer's tenure:", subscriptions[1, 1])
+
+# Exercise 02 — Broadcasting
+factors = np.array([0.9, 2])
+
+print("Factors:", factors)
+print("Factors shape:", factors.shape)
+
+# The two factors match the two columns, so NumPy applies them to each row.
+adjusted = subscriptions * factors
+
+with np.printoptions(suppress=True):
+    print("Adjusted:", adjusted)
+print("Adjusted dtype:", adjusted.dtype)

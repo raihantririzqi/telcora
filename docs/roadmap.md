@@ -204,7 +204,7 @@ Use dimensions, dtypes, indexing, and vectorized arithmetic.
 **Concepts** · Vectors, matrices, broadcasting.
 
 - [x] **01** Convert the three synthetic rows to a 3 × 2 array of integers. Inspect its shape and dtype. Read the second customer's tenure by indexing the array.
-- [ ] **02** Use broadcasting to discount each monthly charge by 10% and double each duration. Keep the original array unchanged.
+- [x] **02** Use broadcasting to discount each monthly charge by 10% and double each duration. Keep the original array unchanged.
 - [ ] **03** Compute the first adjusted row by hand. Check both values and verify that the output shape matches the input.
 - [ ] **Acceptance criteria** · Shapes and expected arithmetic are explained.
 
