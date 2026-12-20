@@ -36,3 +36,24 @@ adjusted = subscriptions * factors
 with np.printoptions(suppress=True):
     print("Adjusted:", adjusted)
 print("Adjusted dtype:", adjusted.dtype)
+
+# Exercise 03 — Manual Calculation & Testing
+# 150,000 × 0.9 = 135,000 rupiah and 24 × 2 = 48 months.
+expected = np.array([135_000, 48])
+
+actual = adjusted[0]
+
+print("Expected:", expected)
+with np.printoptions(suppress=True):
+    print("Actual:", actual)
+
+np.testing.assert_allclose(actual, expected)
+
+assert adjusted.shape == subscriptions.shape
+
+np.testing.assert_array_equal(
+    subscriptions,
+    np.array(rows, dtype=np.int64),
+)
+
+print("All tests passed!")

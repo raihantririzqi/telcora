@@ -1,6 +1,6 @@
 # 100-day learning roadmap
 
-**Verified progress** · 5/100 days complete (5%) · Days 001–005 completed
+**Verified progress** · 6/100 days complete (6%) · Days 001–006 completed
 
 [Day 001 checklist](#day-001--initialize-the-learning-workspace) · [Day 002 checklist](#day-002--python-values-and-functions) · [Day 003 checklist](#day-003--python-collections) · [Day 004 checklist](#day-004--control-flow-and-comprehensions) · [Day 005 checklist](#day-005--modules-imports-and-exceptions) · [Day 006 checklist](#day-006--numpy-arrays) · [Phase overview](../ROADMAP.md)
 
@@ -197,7 +197,7 @@ Python tutorial: modules and errors/exceptions.
 
 ## Day 006 — NumPy arrays
 
-**Status** · In progress
+**Status** · Completed
 
 Use dimensions, dtypes, indexing, and vectorized arithmetic.
 
@@ -205,10 +205,12 @@ Use dimensions, dtypes, indexing, and vectorized arithmetic.
 
 - [x] **01** Convert the three synthetic rows to a 3 × 2 array of integers. Inspect its shape and dtype. Read the second customer's tenure by indexing the array.
 - [x] **02** Use broadcasting to discount each monthly charge by 10% and double each duration. Keep the original array unchanged.
-- [ ] **03** Compute the first adjusted row by hand. Check both values and verify that the output shape matches the input.
-- [ ] **Acceptance criteria** · Shapes and expected arithmetic are explained.
+- [x] **03** Compute the first adjusted row by hand. Check both values and verify that the output shape matches the input.
+- [x] **Acceptance criteria** · The two factors have shape `(2,)` and match the last dimension of `(3, 2)`. Each row keeps two columns. The first row becomes `[135000, 48]` because `150000 × 0.9 = 135000` and `24 × 2 = 48`.
 
 **Deliverable** · [Day 006 exercise](../exercises/day_006_numpy_arrays.py). Run `uv run --locked python exercises/day_006_numpy_arrays.py`.
+
+**Evidence** · [The broadcasting test](../tests/test_day_006.py) checks the array shapes, input dtype, unchanged original values and all three adjusted rows.
 
 <details>
 <summary>References and suggested commit</summary>

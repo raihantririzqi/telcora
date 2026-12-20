@@ -327,10 +327,10 @@ The [100 daily checklists](docs/roadmap.md) track verified tasks and acceptance
 criteria. [Day 001 – workspace setup](docs/roadmap.md#day-001--initialize-the-learning-workspace),
 [Day 002 – Python exercises](docs/roadmap.md#day-002--python-values-and-functions),
 [Day 003 – Python collections](docs/roadmap.md#day-003--python-collections),
-[Day 004 – Control flow](docs/roadmap.md#day-004--control-flow-and-comprehensions)
-and [Day 005 – Modules and exceptions](docs/roadmap.md#day-005--modules-imports-and-exceptions)
-are complete. [Day 006 – NumPy arrays](docs/roadmap.md#day-006--numpy-arrays)
-is in progress. Run the exercises from the project root.
+[Day 004 – Control flow](docs/roadmap.md#day-004--control-flow-and-comprehensions),
+[Day 005 – Modules and exceptions](docs/roadmap.md#day-005--modules-imports-and-exceptions)
+and [Day 006 – NumPy arrays](docs/roadmap.md#day-006--numpy-arrays)
+are complete. Run the exercises from the project root.
 
 ```sh
 uv run --locked python exercises/day_002_values_functions.py
