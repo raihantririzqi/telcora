@@ -143,9 +143,9 @@ See the curated [official learning resources](docs/resources.md) for Python, ML,
 | Storage/MLOps | CI definition | PostgreSQL, MLflow, DVC, Docker, GitHub Actions extensions |
 
 No FastAPI service is part of the primary architecture. Day 006 added NumPy as
-the first Python runtime dependency. Rust dependencies are empty. Jupyter will
-be added when the first notebook is needed. See the [daily checklists](docs/roadmap.md)
-for verified progress.
+the first Python runtime dependency. Day 007 adds a development kernel for
+[notebooks](notebooks/README.md). Rust dependencies are empty. See the
+[daily checklists](docs/roadmap.md) for verified progress.
 
 ## System architecture
 

@@ -223,18 +223,18 @@ Use dimensions, dtypes, indexing, and vectorized arithmetic.
 
 ## Day 007 — NumPy operations
 
-**Status** · Planned
+**Status** · In progress
 
 Aggregate, mask, reshape, and handle missing numeric values.
 
 **Concepts** · Reduction axes and numerical precision.
 
-- [ ] Reshape a synthetic array into a table. Mask missing values and compute per-column means and per-row sums in comparable units.
-- [ ] Predict the length of each result before choosing axis 0 or 1.
-- [ ] Check one mean and one sum by hand. State the tolerance for decimal comparisons.
+- [x] **01** Reshape six synthetic bill amounts into a 3 × 2 table. Create a Boolean mask and count missing entries.
+- [ ] **02** Predict both output shapes. Compute means per month and recorded sums per customer, skipping missing values. Use the mask to identify incomplete totals.
+- [ ] **03** Check one mean and one sum by hand. Compare both values with a stated tolerance and verify the output shapes.
 - [ ] **Acceptance criteria** · Axis choices are correct and reproducible.
 
-**Deliverable** · Notebook exercise.
+**Deliverable** · [Day 007 notebook](../notebooks/day-007-numpy-operations.ipynb). Select the project kernel using the [notebook setup instructions](../notebooks/README.md).
 
 <details>
 <summary>References and suggested commit</summary>
