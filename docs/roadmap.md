@@ -230,7 +230,7 @@ Aggregate, mask, reshape, and handle missing numeric values.
 **Concepts** · Reduction axes and numerical precision.
 
 - [x] **01** Reshape six synthetic bill amounts into a 3 × 2 table. Create a Boolean mask and count missing entries.
-- [ ] **02** Predict both output shapes. Compute means per month and recorded sums per customer, skipping missing values. Use the mask to identify incomplete totals.
+- [x] **02** Predict both output shapes. Compute means per month and recorded sums per customer, skipping missing values. Use the mask to identify incomplete totals.
 - [ ] **03** Check one mean and one sum by hand. Compare both values with a stated tolerance and verify the output shapes.
 - [ ] **Acceptance criteria** · Axis choices are correct and reproducible.
 
