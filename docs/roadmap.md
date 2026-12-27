@@ -1,8 +1,8 @@
 # 100-day learning roadmap
 
-**Verified progress** · 6/100 days complete (6%) · Days 001–006 completed
+**Verified progress** · 7/100 days complete (7%) · Days 001–007 completed
 
-[Day 001 checklist](#day-001--initialize-the-learning-workspace) · [Day 002 checklist](#day-002--python-values-and-functions) · [Day 003 checklist](#day-003--python-collections) · [Day 004 checklist](#day-004--control-flow-and-comprehensions) · [Day 005 checklist](#day-005--modules-imports-and-exceptions) · [Day 006 checklist](#day-006--numpy-arrays) · [Phase overview](../ROADMAP.md)
+[Day 001 checklist](#day-001--initialize-the-learning-workspace) · [Day 002 checklist](#day-002--python-values-and-functions) · [Day 003 checklist](#day-003--python-collections) · [Day 004 checklist](#day-004--control-flow-and-comprehensions) · [Day 005 checklist](#day-005--modules-imports-and-exceptions) · [Day 006 checklist](#day-006--numpy-arrays) · [Day 007 checklist](#day-007--numpy-operations) · [Phase overview](../ROADMAP.md)
 
 <details>
 <summary>Jump to any day</summary>
@@ -223,7 +223,7 @@ Use dimensions, dtypes, indexing, and vectorized arithmetic.
 
 ## Day 007 — NumPy operations
 
-**Status** · In progress
+**Status** · Completed
 
 Aggregate, mask, reshape, and handle missing numeric values.
 
@@ -231,8 +231,8 @@ Aggregate, mask, reshape, and handle missing numeric values.
 
 - [x] **01** Reshape six synthetic bill amounts into a 3 × 2 table. Create a Boolean mask and count missing entries.
 - [x] **02** Predict both output shapes. Compute means per month and recorded sums per customer, skipping missing values. Use the mask to identify incomplete totals.
-- [ ] **03** Check one mean and one sum by hand. Compare both values with a stated tolerance and verify the output shapes.
-- [ ] **Acceptance criteria** · Axis choices are correct and reproducible.
+- [x] **03** Check one mean and one sum by hand. Compare both values with a stated tolerance and verify the output shapes.
+- [x] **Acceptance criteria** · Axis choices are correct and reproducible.
 
 **Deliverable** · [Day 007 notebook](../notebooks/day-007-numpy-operations.ipynb). Select the project kernel using the [notebook setup instructions](../notebooks/README.md).
 
