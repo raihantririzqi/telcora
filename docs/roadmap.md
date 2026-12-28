@@ -258,6 +258,18 @@ Inspect DataFrames, dtypes, selection, and summaries.
 - [ ] **03** Compare row counts and one category count with the fixture. Keep real data out of this exercise.
 - [ ] **Acceptance criteria** · No real dataset download before scheduled day.
 
+**Steps**
+
+1. Read [Read and write tabular data](https://pandas.pydata.org/docs/getting_started/intro_tutorials/02_read_write.html). Find the `read_csv` argument that sets column types.
+2. Before running any cell, write your predictions in a markdown cell: each column's type with and without explicit types, the row count, missing values per column and the number of distinct plans.
+3. Exercise 01 · Read the inline CSV with explicit column types. Confirm that the IDs keep their leading zeros.
+4. Exercise 02 · Inspect the column types, missing values per column and plan cardinality. Compare each result with your prediction and explain any mismatch in a markdown cell.
+5. Exercise 03 · Read [Select a subset of a DataFrame](https://pandas.pydata.org/docs/getting_started/intro_tutorials/03_subset_data.html). Select the Basic rows with a Boolean mask. Assert the total row count and the Basic count against your hand counts.
+6. Count the Basic subscriptions with a recorded charge. Write one sentence on how you treated the zero and the blank entry.
+7. Answer the check questions below without running code. Then verify each answer in the notebook.
+8. Restart the kernel and run all cells. Run `make check`.
+9. Check off each verified task and update the day status.
+
 **Common pitfalls**
 
 - Without an explicit dtype, `read_csv` infers `customer_id` as an integer and `001` becomes `1`. The leading zeros cannot be recovered afterwards.
