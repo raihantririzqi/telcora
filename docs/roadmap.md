@@ -254,7 +254,7 @@ Inspect DataFrames, dtypes, selection, and summaries.
 **Concepts** · Tabular schema and cardinality.
 
 - [x] **01** Read a synthetic CSV with an ID, plan and monthly charge. Preserve leading zeros in IDs.
-- [ ] **02** Inspect the column types, missing values and number of distinct plans.
+- [x] **02** Inspect the column types, missing values and number of distinct plans.
 - [ ] **03** Compare row counts and one category count with the fixture. Keep real data out of this exercise.
 - [ ] **Acceptance criteria** · No real dataset download before scheduled day.
 
