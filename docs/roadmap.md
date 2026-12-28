@@ -247,23 +247,41 @@ NumPy fundamentals and array API.
 
 ## Day 008 — Pandas foundations
 
-**Status** · Planned
+**Status** · In progress
 
 Inspect DataFrames, dtypes, selection, and summaries.
 
 **Concepts** · Tabular schema and cardinality.
 
-- [ ] Read a synthetic CSV with an ID, plan and monthly charge. Preserve leading zeros in IDs.
-- [ ] Inspect the column types, missing values and number of distinct plans.
-- [ ] Compare row counts and one category count with the fixture. Keep real data out of this exercise.
+- [x] **01** Read a synthetic CSV with an ID, plan and monthly charge. Preserve leading zeros in IDs.
+- [ ] **02** Inspect the column types, missing values and number of distinct plans.
+- [ ] **03** Compare row counts and one category count with the fixture. Keep real data out of this exercise.
 - [ ] **Acceptance criteria** · No real dataset download before scheduled day.
+
+**Common pitfalls**
+
+- Without an explicit dtype, `read_csv` infers `customer_id` as an integer and `001` becomes `1`. The leading zeros cannot be recovered afterwards.
+- A blank cell in an integer column makes the default dtype `float64` with `NaN`. The nullable `Int64` dtype keeps whole numbers and marks the blank as `<NA>`.
+- A charge of `0` is a recorded value. `isna()` flags only the blank entry.
+- `len(df)` counts rows. `count()`, `nunique()` and `value_counts()` skip missing values by default.
+
+**Check questions** · Answer without running code, then verify in the notebook.
+
+1. What does `customer_id` look like if you omit the dtype, and why is that a schema problem and not a display problem?
+2. The fixture has five rows, one blank charge and one zero charge. What do `len(subscriptions)`, `subscriptions["monthly_charge"].count()` and `subscriptions["monthly_charge"].isna().sum()` return?
+3. Why does the notebook use `Int64` and not `int64` for `monthly_charge`?
+4. How many distinct plans are there? Would a row with a missing plan change `nunique()`?
 
 **Deliverable** · Notebook with a synthetic CSV schema.
 
 <details>
 <summary>References and suggested commit</summary>
 
-pandas getting started tutorials.
+- [Read and write tabular data](https://pandas.pydata.org/docs/getting_started/intro_tutorials/02_read_write.html)
+- [Select a subset of a DataFrame](https://pandas.pydata.org/docs/getting_started/intro_tutorials/03_subset_data.html)
+- [Calculate summary statistics](https://pandas.pydata.org/docs/getting_started/intro_tutorials/06_calculate_statistics.html)
+- [Working with missing data](https://pandas.pydata.org/docs/user_guide/missing_data.html)
+- [Nullable integer data type](https://pandas.pydata.org/docs/user_guide/integer_na.html)
 
 `docs: day-008 pandas foundations`
 
