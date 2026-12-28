@@ -1,46 +1,66 @@
 # Dataset policy and acquisition plan
 
-**Day 001: documentation only. Do not download or commit the dataset.**
+Start with the [Day 009 checklist](../docs/roadmap.md#day-009--dataset-acquisition-and-provenance).
+Keep the raw file local. Record only source information and metadata here.
 
-## Source and attribution
+## Day 009 provenance record
 
-- Dataset: **Telco Customer Churn**.
-- Kaggle publisher/handle: **BlastChar / `blastchar`**.
-- Identifier: `blastchar/telco-customer-churn`.
-- Canonical listing: https://www.kaggle.com/datasets/blastchar/telco-customer-churn.
-- Expected context: IBM sample customer-churn data redistributed through Kaggle;
-  verify original attribution against the source description at acquisition.
-- Publisher identity is not proof of ownership of all underlying rights.
-- Expected CSV name: `WA_Fn-UseC_-Telco-Customer-Churn.csv`; verify the downloaded
-  filename and schema rather than assuming they have remained unchanged.
+**Acquisition paused on 2026-12-28.** The available notices do not establish
+permission for local educational model training on this version. Obtain applicable
+terms or confirmation from the rights holder before downloading the CSV.
 
-## Licensing and limitations
+### 01 — Source and permitted uses
 
-The exact current dataset license could not be verified from the accessible Kaggle
-listing during Day 001. Do not infer a permissive license from availability, another
-project's README, or this repository's MIT license. Before Day 009 acquisition,
-record the exact license/terms, retrieval date, dataset version, attribution text,
-file hash, and permitted uses in a provenance document. If terms are unclear, pause
-acquisition/reuse and resolve them with the publisher; do not redistribute data.
+| Field | Evidence |
+| --- | --- |
+| Dataset | [Telco Customer Churn](https://www.kaggle.com/datasets/blastchar/telco-customer-churn), uploaded by BlastChar |
+| Version and review date | Version 1, checked on 2026-12-28 via the [Kaggle metadata API](https://www.kaggle.com/api/v1/datasets/view/blastchar/telco-customer-churn) |
+| Provider attribution | The listing credits IBM Sample Data Sets. The original distribution terms for this CSV remain unverified. |
+| License field | “Data files © Original Authors”. The metadata provides no license URL or named license version. |
+| Permitted uses | The listing describes a learning purpose. No explicit terms covering local training, model publication or redistribution were verified. |
+| Required attribution | No required wording was identified. Keep the source credit above and verify any additional conditions before use. |
 
-The MIT license applies to Telcora's original source code, not this dataset or
-third-party artifacts. Treat derived models separately. Sample data may not represent
-current customers, a specific operator, geography, or deployment period. There is
-no established intervention effect, temporal generalization, or causal identification.
-No confidential employer/customer dataset may be substituted.
+The listing links to an [enhanced IBM Cognos sample](https://community.ibm.com/community/user/blogs/steven-macko/2019/07/11/telco-customer-churn-1113).
+Its additional fields and population description apply to that release. The
+[IBM Labs license statement](https://github.com/IBM-Labs/telco-customer-churn-on-icp4d#license)
+covers a code pattern and does not establish a license for the Kaggle CSV.
+Telcora's MIT license covers its original code. Keep raw data out of Git.
 
-## Future manual download (Day 009 or later)
+### 02 — Local file and integrity
 
-1. Open the canonical Kaggle page and authenticate in your own browser if required.
-2. Read and record the data license and original-provider notices.
-3. Download the dataset archive using Kaggle's download control.
-4. Extract the CSV into `data/raw/`; keep that source copy unchanged.
-5. Record version, acquisition date, SHA-256, schema, and observed dimensions locally.
-6. Verify `git status --ignored data/` before committing documentation.
+The listing names `WA_Fn-UseC_-Telco-Customer-Churn.csv`. A path-only check
+matched `*.csv` in `.gitignore`. No file was acquired, so the retrieval date,
+downloaded version, local filename and SHA-256 remain pending.
 
-## Future CLI download (not executed on Day 001)
+After permission is confirmed, download the archive in your browser and extract
+the CSV unchanged into `data/raw/`. Replace `FILENAME.csv` with the actual filename.
+Record the retrieval details and digest here and confirm Git ignores the file.
 
-Install the CLI in an isolated tool environment, then authenticate in your terminal
+```sh
+git status --ignored data/
+git check-ignore -v -- "data/raw/FILENAME.csv"
+shasum -a 256 "data/raw/FILENAME.csv"
+```
+
+### 03 — Dataset description
+
+The following details come from the Kaggle listing. Local verification is pending.
+
+| Field | Source description |
+| --- | --- |
+| Dimensions | 7,043 data rows and 21 columns, including the target |
+| Unit of observation | One customer per row |
+| Target | `Churn` indicates whether the customer left during the preceding month. |
+| Sampling frame | The listing does not establish the eligible population or selection method. |
+| Population limits | Representativeness for any specific operator, region or time period remains unknown. |
+
+After acquisition, use pandas to record the ordered column names and verify
+the row and column counts. Exclude the header from the row count. Do not display
+customer records or explore values during acquisition.
+
+## Optional CLI reference
+
+The same permission check applies to the CLI. Install the CLI in an isolated tool environment, then authenticate in your terminal
 using Kaggle's supported login flow. Never paste a token into issues, notebooks,
 commits, terminal transcripts shared publicly, or chat.
 

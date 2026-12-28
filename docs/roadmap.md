@@ -396,15 +396,15 @@ Inspect DataFrames, dtypes, selection, and summaries.
 
 ## Day 009 — Dataset acquisition and provenance
 
-**Status** · Planned
+**Status** · In progress. Download paused pending confirmation of permitted uses. See the [source review](../data/README.md#01--source-and-permitted-uses).
 
 Review terms and acquire the chosen dataset.
 
 **Concepts** · Sampling frame, unit of observation, target.
 
-- [ ] Check the source terms and permitted uses before downloading. Stop if permission is unclear.
-- [ ] Save the permitted file locally under data/raw and verify that Git ignores it.
-- [ ] Record the source, terms, retrieval date, version, SHA-256, schema, observation unit and population limits in the data documentation.
+- [x] **01** Check the source terms and permitted uses before downloading. Stop if permission is unclear.
+- [ ] **02** Save the permitted file locally under data/raw and verify that Git ignores it.
+- [ ] **03** Record the source, terms, retrieval date, version, SHA-256, schema, observation unit and population limits in the data documentation.
 - [ ] **Acceptance criteria** · Terms recorded. Raw file ignored by Git. No data commit.
 
 **Steps**
@@ -417,7 +417,7 @@ Review terms and acquire the chosen dataset.
 6. Record the retrieval date, dataset version, filename, hash, column names, row count, observation unit and population limits in `data/README.md`.
 7. Run `make check`. Check off each verified task and update the day status.
 
-**Deliverable** · Ignored local dataset and a provenance record.
+**Deliverable** · An ignored local CSV and a [provenance record](../data/README.md#day-009-provenance-record).
 
 <details>
 <summary>References and suggested commit</summary>
