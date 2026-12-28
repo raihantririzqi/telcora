@@ -8,7 +8,8 @@
 [Day 004 – Control flow](docs/roadmap.md#day-004--control-flow-and-comprehensions) ·
 [Day 005 – Modules and exceptions](docs/roadmap.md#day-005--modules-imports-and-exceptions) ·
 [Day 006 – NumPy arrays](docs/roadmap.md#day-006--numpy-arrays) ·
-[Day 007 – NumPy operations](docs/roadmap.md#day-007--numpy-operations)
+[Day 007 – NumPy operations](docs/roadmap.md#day-007--numpy-operations) ·
+[Day 008 – Pandas foundations](docs/roadmap.md#day-008--pandas-foundations)
 
 | Days | Phase | Learning outcome |
 | --- | --- | --- |

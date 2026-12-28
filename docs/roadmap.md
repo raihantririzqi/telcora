@@ -1,8 +1,8 @@
 # 100-day learning roadmap
 
-**Verified progress** · 7/100 days complete (7%) · Days 001–007 completed
+**Verified progress** · 8/100 days complete (8%) · Days 001–008 completed
 
-[Day 001 checklist](#day-001--initialize-the-learning-workspace) · [Day 002 checklist](#day-002--python-values-and-functions) · [Day 003 checklist](#day-003--python-collections) · [Day 004 checklist](#day-004--control-flow-and-comprehensions) · [Day 005 checklist](#day-005--modules-imports-and-exceptions) · [Day 006 checklist](#day-006--numpy-arrays) · [Day 007 checklist](#day-007--numpy-operations) · [Phase overview](../ROADMAP.md)
+[Day 001 checklist](#day-001--initialize-the-learning-workspace) · [Day 002 checklist](#day-002--python-values-and-functions) · [Day 003 checklist](#day-003--python-collections) · [Day 004 checklist](#day-004--control-flow-and-comprehensions) · [Day 005 checklist](#day-005--modules-imports-and-exceptions) · [Day 006 checklist](#day-006--numpy-arrays) · [Day 007 checklist](#day-007--numpy-operations) · [Day 008 checklist](#day-008--pandas-foundations) · [Phase overview](../ROADMAP.md)
 
 <details>
 <summary>Jump to any day</summary>
@@ -340,7 +340,7 @@ Aggregate, mask, reshape, and handle missing numeric values.
 
 ## Day 008 — Pandas foundations
 
-**Status** · In progress
+**Status** · Completed
 
 Inspect DataFrames, dtypes, selection, and summaries.
 
@@ -348,8 +348,8 @@ Inspect DataFrames, dtypes, selection, and summaries.
 
 - [x] **01** Read a synthetic CSV with an ID, plan and monthly charge. Preserve leading zeros in IDs.
 - [x] **02** Inspect the column types, missing values and number of distinct plans.
-- [ ] **03** Compare row counts and one category count with the fixture. Keep real data out of this exercise.
-- [ ] **Acceptance criteria** · No real dataset download before scheduled day.
+- [x] **03** Compare row counts and one category count with the fixture. Keep real data out of this exercise.
+- [x] **Acceptance criteria** · No real dataset download before scheduled day.
 
 **Steps**
 
@@ -377,7 +377,9 @@ Inspect DataFrames, dtypes, selection, and summaries.
 3. Why does the notebook use `Int64` and not `int64` for `monthly_charge`?
 4. How many distinct plans are there? Would a row with a missing plan change `nunique()`?
 
-**Deliverable** · Notebook with a synthetic CSV schema.
+**Deliverable** · [Day 008 notebook](../notebooks/day-008-pandas-foundations.ipynb) with an inline synthetic CSV.
+
+**Evidence** · The notebook verifies five subscriptions across three plans. Three subscriptions use Basic and two of those have recorded charges, including one zero.
 
 <details>
 <summary>References and suggested commit</summary>
