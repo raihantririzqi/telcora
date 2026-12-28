@@ -45,7 +45,13 @@ dist/
 !/data/external/.gitkeep
 /models/*
 !/models/.gitkeep
+# Kaggle downloads before extraction
+/archive.zip
+/data/*.zip
+telco-customer-churn*.zip
+WA_Fn-UseC_-Telco-Customer-Churn*.zip
 *.csv
+*.csv.gz
 *.parquet
 *.feather
 *.pkl

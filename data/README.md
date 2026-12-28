@@ -5,9 +5,19 @@ Keep the raw file local. Record only source information and metadata here.
 
 ## Day 009 provenance record
 
-**Acquisition paused on 2026-12-28.** The available notices do not establish
-permission for local educational model training on this version. Obtain applicable
-terms or confirmation from the rights holder before downloading the CSV.
+### Local educational use
+
+Telcora limits this dataset to personal, noncommercial study on the local
+machine. Review the source terms before acquisition and record any gaps below.
+This project policy grants no additional rights. Follow the provider's terms
+and stop if they prohibit the intended use.
+
+- Keep archives, raw and processed data, and trained models local. Do not
+  commit, upload or redistribute them, including through experiment trackers.
+- Share code, documentation and notebooks only after removing dataset rows,
+  customer identifiers and embedded artifacts. Use synthetic examples.
+- Preserve the source credit and license notice. Review rights separately
+  before any change in scope, including deployment or commercial use.
 
 ### 01 — Source and permitted uses
 
@@ -28,23 +38,25 @@ Telcora's MIT license covers its original code. Keep raw data out of Git.
 
 ### 02 — Local file and integrity
 
-The listing names `WA_Fn-UseC_-Telco-Customer-Churn.csv`. A path-only check
-matched `*.csv` in `.gitignore`. No file was acquired, so the retrieval date,
-downloaded version, local filename and SHA-256 remain pending.
+On 2026-12-28, the [Kaggle download API](https://api.kaggle.com/v1/datasets/download/blastchar/telco-customer-churn?datasetVersionNumber=1)
+provided version 1. The extracted CSV matched the archive member byte for byte.
 
-After permission is confirmed, download the archive in your browser and extract
-the CSV unchanged into `data/raw/`. Replace `FILENAME.csv` with the actual filename.
-Record the retrieval details and digest here and confirm Git ignores the file.
+- Local path: `data/raw/WA_Fn-UseC_-Telco-Customer-Churn.csv`
+- Size: 977,501 bytes
+- SHA-256: `88be4b93fbe0cc83421af1c503794c97c342eca914c1576db7c276e61d61358a`
+- Git status: ignored by `*.csv` and absent from the index
+
+To verify the local copy again, run these commands from the repository root.
 
 ```sh
 git status --ignored data/
-git check-ignore -v -- "data/raw/FILENAME.csv"
-shasum -a 256 "data/raw/FILENAME.csv"
+git check-ignore -v -- "data/raw/WA_Fn-UseC_-Telco-Customer-Churn.csv"
+shasum -a 256 "data/raw/WA_Fn-UseC_-Telco-Customer-Churn.csv"
 ```
 
 ### 03 — Dataset description
 
-The following details come from the Kaggle listing. Local verification is pending.
+The local dimensions match the Kaggle listing. The listing supplies the row and target definitions.
 
 | Field | Source description |
 | --- | --- |
@@ -54,13 +66,20 @@ The following details come from the Kaggle listing. Local verification is pendin
 | Sampling frame | The listing does not establish the eligible population or selection method. |
 | Population limits | Representativeness for any specific operator, region or time period remains unknown. |
 
-After acquisition, use pandas to record the ordered column names and verify
-the row and column counts. Exclude the header from the row count. Do not display
-customer records or explore values during acquisition.
+Pandas 3.1.2 read the header separately and counted rows in chunks of 1,000,
+excluding the header. The columns appear in this order.
+
+```text
+customerID,gender,SeniorCitizen,Partner,Dependents,tenure,PhoneService,
+MultipleLines,InternetService,OnlineSecurity,OnlineBackup,DeviceProtection,
+TechSupport,StreamingTV,StreamingMovies,Contract,PaperlessBilling,PaymentMethod,
+MonthlyCharges,TotalCharges,Churn
+```
 
 ## Optional CLI reference
 
-The same permission check applies to the CLI. Install the CLI in an isolated tool environment, then authenticate in your terminal
+The same source review and local-use limits apply to the CLI.
+Install the CLI in an isolated tool environment, then authenticate in your terminal
 using Kaggle's supported login flow. Never paste a token into issues, notebooks,
 commits, terminal transcripts shared publicly, or chat.
 

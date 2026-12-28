@@ -331,7 +331,8 @@ criteria. [Day 001 – workspace setup](docs/roadmap.md#day-001--initialize-the-
 [Day 005 – Modules and exceptions](docs/roadmap.md#day-005--modules-imports-and-exceptions),
 [Day 006 – NumPy arrays](docs/roadmap.md#day-006--numpy-arrays),
 [Day 007 – NumPy operations](docs/roadmap.md#day-007--numpy-operations),
-and [Day 008 – Pandas foundations](docs/roadmap.md#day-008--pandas-foundations)
+[Day 008 – Pandas foundations](docs/roadmap.md#day-008--pandas-foundations),
+and [Day 009 – Dataset acquisition and provenance](docs/roadmap.md#day-009--dataset-acquisition-and-provenance)
 are complete. Run the exercises from the project root.
 
 ```sh

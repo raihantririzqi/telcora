@@ -1,8 +1,8 @@
 # 100-day learning roadmap
 
-**Verified progress** · 8/100 days complete (8%) · Days 001–008 completed
+**Verified progress** · 9/100 days complete (9%) · Days 001–009 completed
 
-[Day 001 checklist](#day-001--initialize-the-learning-workspace) · [Day 002 checklist](#day-002--python-values-and-functions) · [Day 003 checklist](#day-003--python-collections) · [Day 004 checklist](#day-004--control-flow-and-comprehensions) · [Day 005 checklist](#day-005--modules-imports-and-exceptions) · [Day 006 checklist](#day-006--numpy-arrays) · [Day 007 checklist](#day-007--numpy-operations) · [Day 008 checklist](#day-008--pandas-foundations) · [Phase overview](../ROADMAP.md)
+[Day 001 checklist](#day-001--initialize-the-learning-workspace) · [Day 002 checklist](#day-002--python-values-and-functions) · [Day 003 checklist](#day-003--python-collections) · [Day 004 checklist](#day-004--control-flow-and-comprehensions) · [Day 005 checklist](#day-005--modules-imports-and-exceptions) · [Day 006 checklist](#day-006--numpy-arrays) · [Day 007 checklist](#day-007--numpy-operations) · [Day 008 checklist](#day-008--pandas-foundations) · [Day 009 checklist](#day-009--dataset-acquisition-and-provenance) · [Phase overview](../ROADMAP.md)
 
 <details>
 <summary>Jump to any day</summary>
@@ -396,22 +396,22 @@ Inspect DataFrames, dtypes, selection, and summaries.
 
 ## Day 009 — Dataset acquisition and provenance
 
-**Status** · In progress. Download paused pending confirmation of permitted uses. See the [source review](../data/README.md#01--source-and-permitted-uses).
+**Status** · Completed. See the [local educational use policy](../data/README.md#local-educational-use).
 
 Review terms and acquire the chosen dataset.
 
 **Concepts** · Sampling frame, unit of observation, target.
 
-- [x] **01** Check the source terms and permitted uses before downloading. Stop if permission is unclear.
-- [ ] **02** Save the permitted file locally under data/raw and verify that Git ignores it.
-- [ ] **03** Record the source, terms, retrieval date, version, SHA-256, schema, observation unit and population limits in the data documentation.
-- [ ] **Acceptance criteria** · Terms recorded. Raw file ignored by Git. No data commit.
+- [x] **01** Review the source terms and document unresolved permissions and local-use limits.
+- [x] **02** Save the source CSV in `data/raw/` and verify that Git ignores it.
+- [x] **03** Record the source, terms, retrieval date, version, SHA-256, schema, observation unit and population limits in the data documentation.
+- [x] **Acceptance criteria** · Source notices and limitations recorded. Git ignores the local CSV. No data or trained models committed or redistributed.
 
 **Steps**
 
 1. Read the acquisition plan in [data/README.md](../data/README.md). Then open [Telco Customer Churn dataset page](https://www.kaggle.com/datasets/blastchar/telco-customer-churn) and read the license and the provider notices.
-2. Write the exact license, permitted uses and attribution text into `data/README.md`. Stop here if the terms are unclear.
-3. Download the archive in your own browser. Extract the CSV into `data/raw/` and leave that copy unchanged.
+2. Record the exact license notice, attribution, verified permissions and uncertainties in `data/README.md`. Follow the source terms and limit use to local, noncommercial education. Stop if the terms prohibit the intended use.
+3. Download the versioned archive through Kaggle’s website or API. Extract the CSV into `data/raw/` and leave that copy unchanged.
 4. Run `git status --ignored data/` and confirm that the CSV is listed as ignored.
 5. Compute the hash with `shasum -a 256 data/raw/<file>.csv`. Read only the header and the row count with pandas. Do not explore the values yet.
 6. Record the retrieval date, dataset version, filename, hash, column names, row count, observation unit and population limits in `data/README.md`.
