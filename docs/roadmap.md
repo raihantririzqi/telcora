@@ -1,8 +1,8 @@
 # 100-day learning roadmap
 
-**Verified progress** · 9/100 days complete (9%) · Days 001–009 completed
+**Verified progress** · 10/100 days complete (10%) · Days 001–010 completed
 
-[Day 001 checklist](#day-001--initialize-the-learning-workspace) · [Day 002 checklist](#day-002--python-values-and-functions) · [Day 003 checklist](#day-003--python-collections) · [Day 004 checklist](#day-004--control-flow-and-comprehensions) · [Day 005 checklist](#day-005--modules-imports-and-exceptions) · [Day 006 checklist](#day-006--numpy-arrays) · [Day 007 checklist](#day-007--numpy-operations) · [Day 008 checklist](#day-008--pandas-foundations) · [Day 009 checklist](#day-009--dataset-acquisition-and-provenance) · [Phase overview](../ROADMAP.md)
+[Day 001 checklist](#day-001--initialize-the-learning-workspace) · [Day 002 checklist](#day-002--python-values-and-functions) · [Day 003 checklist](#day-003--python-collections) · [Day 004 checklist](#day-004--control-flow-and-comprehensions) · [Day 005 checklist](#day-005--modules-imports-and-exceptions) · [Day 006 checklist](#day-006--numpy-arrays) · [Day 007 checklist](#day-007--numpy-operations) · [Day 008 checklist](#day-008--pandas-foundations) · [Day 009 checklist](#day-009--dataset-acquisition-and-provenance) · [Day 010 checklist](#day-010--dataset-schema-and-split-reservation) · [Phase overview](../ROADMAP.md)
 
 <details>
 <summary>Jump to any day</summary>
@@ -432,16 +432,16 @@ Review terms and acquire the chosen dataset.
 
 ## Day 010 — Dataset schema and split reservation
 
-**Status** · Planned
+**Status** · Completed. See the [notebook](../notebooks/day-010-schema-and-split.ipynb) and [data card](../data/README.md#day-010-data-card).
 
 Validate observed schema and reserve a sealed test split before decision-driving EDA.
 
 **Concepts** · Sampling, stratification, temporal/group split logic.
 
-- [ ] Identify the target, positive class, identifiers, time fields and prediction cutoff.
-- [ ] Choose a group, time or stratified split as the data permits. Reserve validation and test before exploratory decisions.
-- [ ] Record the seed or cutoff and partition sizes. Verify disjointness and keep test labels sealed.
-- [ ] **Acceptance criteria** · Split choice justified. Test labels remain sealed.
+- [x] Identify the target, positive class, identifiers, time fields and prediction cutoff.
+- [x] Choose a group, time or stratified split as the data permits. Reserve validation and test before exploratory decisions.
+- [x] Record the seed or cutoff and partition sizes. Verify disjointness and keep test labels sealed.
+- [x] **Acceptance criteria** · Split choice justified. Test labels remain sealed.
 
 **Steps**
 

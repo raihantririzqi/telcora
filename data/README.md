@@ -76,6 +76,27 @@ TechSupport,StreamingTV,StreamingMovies,Contract,PaperlessBilling,PaymentMethod,
 MonthlyCharges,TotalCharges,Churn
 ```
 
+## Day 010 data card
+
+The [Day 010 notebook](../notebooks/day-010-schema-and-split.ipynb) reads the
+unchanged Day 009 version 1 CSV as strings, preserving blanks. Exercise 02
+lists each column and its semantic type.
+
+| Field | Verified record |
+| --- | --- |
+| Schema | 7,043 rows, 21 columns. `customerID` identifies customers, `Churn` is the target, and the other 19 columns are candidate features. |
+| Observation unit | One row per customer, 7,043 unique IDs, zero blank or repeated IDs. |
+| Prediction task | Positive class `Yes` means churn during the preceding month. Require features available before that month. Their actual measurement times are unknown. |
+| Strategy | Assume independent customers. Unique IDs require no customer grouping. No observation timestamp supports a temporal split. Stratify by churn to preserve approximate class proportions. Future performance remains untested. |
+| Reproduction | Python 3.12.16, pandas 3.1.2, NumPy 2.5.5, scikit-learn 1.10.0. Keep source order. Use seed 42 twice, training on 70% and dividing the remaining 30% equally for validation and test. |
+| Partition sizes | 4,930 training, 1,056 validation, 1,057 test. |
+| Integrity | All three pairs are disjoint. All 7,043 IDs occur exactly once in the manifest and match their original assignments. Two runs produced identical manifest bytes. |
+| Manifest SHA-256 | `a3a008261572487af657ae97af6e39f111bd4526da7380d41addfccd5821134d` |
+| Test isolation | After stratification, checks use IDs and partition sizes only. Keep test labels sealed until the frozen evaluation. |
+
+Git ignores both `data/interim/split_manifest.csv` and
+`data/interim/split_metadata.json`. Keep both local.
+
 ## Optional CLI reference
 
 The same source review and local-use limits apply to the CLI.
