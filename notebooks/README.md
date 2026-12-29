@@ -2,6 +2,7 @@
 
 - [Day 007 — NumPy operations](day-007-numpy-operations.ipynb)
 - [Day 008 — Pandas foundations](day-008-pandas-foundations.ipynb) uses an inline synthetic CSV.
+- [Day 010 — Schema and split reservation](day-010-schema-and-split.ipynb) verifies a reproducible customer split.
 
 Run `uv sync --locked` to set up the project environment. Open the notebook in
 VS Code with the Jupyter extension, then select the project's `.venv/bin/python`
