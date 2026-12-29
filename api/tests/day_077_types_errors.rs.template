@@ -1,0 +1,14 @@
+// Day 077 — Structs, enums, traits, and error handling
+// Represent data with Rust types and propagate expected failures explicitly.
+
+
+// Exercise 01 — Subscription types
+// Model a telecom value with a struct and enum. Use Option for an absent value.
+
+
+// Exercise 02 — Error handling
+// Write a pure function returning Result and handle both variants with pattern matching.
+
+
+// Exercise 03 — Success and failure cases
+// Compile and test success and error cases. Explain when a trait or generic parameter would help.

@@ -1,0 +1,16 @@
+// Day 076 — Rust fundamentals, ownership, and borrowing
+// Explain Rust ownership, moves, references, borrowing, and lifetime intuition.
+
+
+// Exercise 01 — Ownership and moves
+// Draw which binding owns a String before and after a move and when the value is dropped.
+
+
+// Exercise 02 — Borrow lifetimes
+// Trace shared and mutable borrows through their last uses. Explain how lifetimes restrict
+// references.
+
+
+// Exercise 03 — Compiler feedback
+// Compile isolated valid examples and explain why a conflicting borrow fails without leaving broken
+// code in the build.
