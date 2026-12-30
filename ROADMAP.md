@@ -11,7 +11,8 @@
 [Day 007 – NumPy operations](docs/roadmap.md#day-007--numpy-operations) ·
 [Day 008 – Pandas foundations](docs/roadmap.md#day-008--pandas-foundations) ·
 [Day 009 – Dataset acquisition and provenance](docs/roadmap.md#day-009--dataset-acquisition-and-provenance) ·
-[Day 010 – Dataset schema and split reservation](docs/roadmap.md#day-010--dataset-schema-and-split-reservation)
+[Day 010 – Dataset schema and split reservation](docs/roadmap.md#day-010--dataset-schema-and-split-reservation) ·
+[Day 011 – Missingness and data types](docs/roadmap.md#day-011--missingness-and-data-types)
 
 | Days | Phase | Learning outcome |
 | --- | --- | --- |

@@ -1,8 +1,8 @@
 # 100-day learning roadmap
 
-**Verified progress** · 10/100 days complete (10%) · Days 001–010 completed
+**Verified progress** · 11/100 days complete (11%) · Days 001–011 completed
 
-[Day 001 checklist](#day-001--initialize-the-learning-workspace) · [Day 002 checklist](#day-002--python-values-and-functions) · [Day 003 checklist](#day-003--python-collections) · [Day 004 checklist](#day-004--control-flow-and-comprehensions) · [Day 005 checklist](#day-005--modules-imports-and-exceptions) · [Day 006 checklist](#day-006--numpy-arrays) · [Day 007 checklist](#day-007--numpy-operations) · [Day 008 checklist](#day-008--pandas-foundations) · [Day 009 checklist](#day-009--dataset-acquisition-and-provenance) · [Day 010 checklist](#day-010--dataset-schema-and-split-reservation) · [Phase overview](../ROADMAP.md)
+[Day 001 checklist](#day-001--initialize-the-learning-workspace) · [Day 002 checklist](#day-002--python-values-and-functions) · [Day 003 checklist](#day-003--python-collections) · [Day 004 checklist](#day-004--control-flow-and-comprehensions) · [Day 005 checklist](#day-005--modules-imports-and-exceptions) · [Day 006 checklist](#day-006--numpy-arrays) · [Day 007 checklist](#day-007--numpy-operations) · [Day 008 checklist](#day-008--pandas-foundations) · [Day 009 checklist](#day-009--dataset-acquisition-and-provenance) · [Day 010 checklist](#day-010--dataset-schema-and-split-reservation) · [Day 011 checklist](#day-011--missingness-and-data-types) · [Phase overview](../ROADMAP.md)
 
 <details>
 <summary>Jump to any day</summary>
@@ -469,16 +469,16 @@ Validate observed schema and reserve a sealed test split before decision-driving
 
 ## Day 011 — Missingness and data types
 
-**Status** · Planned
+**Status** · Completed. The [conversion checks](../notebooks/day-011-missingness-and-types.ipynb#Exercise-03--Conversion-checks) retained 4,930 training rows. Seven whitespace-only entries in `TotalCharges` became missing. No nonblank numeric input failed parsing.
 
 Identify invalid and missing values without guessing.
 
 **Concepts** · Missingness mechanisms and measurement scales.
 
-- [ ] On training data, count nulls, blanks and numeric parse failures separately.
-- [ ] List allowed categories and measurement scales. Define a conversion rule for each affected field.
-- [ ] Check a synthetic blank and malformed number. Compare missing counts before and after conversion.
-- [ ] **Acceptance criteria** · Every conversion has explicit evidence/rule.
+- [x] On training data, count nulls, blanks and numeric parse failures separately.
+- [x] List allowed categories and measurement scales. Define a [conversion rule for each affected field](../notebooks/day-011-missingness-and-types.ipynb#Training-schema-and-conversion-rules).
+- [x] Check a synthetic blank and malformed number. Compare missing counts before and after conversion.
+- [x] **Acceptance criteria** · Every conversion has explicit evidence/rule.
 
 **Steps**
 

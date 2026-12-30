@@ -333,7 +333,8 @@ criteria. [Day 001 – workspace setup](docs/roadmap.md#day-001--initialize-the-
 [Day 007 – NumPy operations](docs/roadmap.md#day-007--numpy-operations),
 [Day 008 – Pandas foundations](docs/roadmap.md#day-008--pandas-foundations),
 [Day 009 – Dataset acquisition and provenance](docs/roadmap.md#day-009--dataset-acquisition-and-provenance),
-and [Day 010 – Dataset schema and split reservation](docs/roadmap.md#day-010--dataset-schema-and-split-reservation)
+[Day 010 – Dataset schema and split reservation](docs/roadmap.md#day-010--dataset-schema-and-split-reservation),
+and [Day 011 – Missingness and data types](docs/roadmap.md#day-011--missingness-and-data-types)
 are complete. Run the exercises from the project root.
 
 ```sh
